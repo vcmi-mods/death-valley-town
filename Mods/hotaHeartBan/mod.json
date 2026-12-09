@@ -1,46 +1,46 @@
 {
-	"name": "HotA Heart assembly restriction",
-	"description": "Disables assembly and disassembly of Heart of the Shadow when HotA Disallow Cloak of the Undead King is active. Existing Hearts and their bonuses remain unchanged.",
-	"modType": "Compatibility",
-	"author": "VCMI ROFL and Turbanellos(Ben Yan), Andruids",
-	"version": "1.0.0",
-	"compatibility": {
-		"min": "1.8.0"
+	"name" : "HotA Heart assembly restriction",
+	"description" : "Disables assembly and disassembly of Heart of the Shadow when HotA Disallow Cloak of the Undead King is active. Existing Hearts and their bonuses remain unchanged.",
+	"modType" : "Compatibility",
+	"author" : "VCMI ROFL and Turbanellos(Ben Yan), Andruids",
+	"version" : "1.0.0",
+	"compatibility" : {
+		"min" : "1.8.0"
 	},
-	"depends": [
+	"depends" : [
 		"death-valley-town",
 		"hota.gamebalance.artifacts.bannedcotuk"
 	],
-	"settings": {
-		"artifacts": {
-			"disabledCombinations": [
+	"settings" : {
+		"artifacts" : {
+			"disabledCombinations" : [
 				"core:cloakOfTheUndeadKing",
 				"death-valley-town:necroAmulet"
 			]
 		}
 	},
-	"polish": {
-		"name": "HotA – zakaz składania Heart",
-		"description": "Wyłącza składanie i rozkładanie Serca Cienia przy aktywnym zakazie składania Płaszcza Nieumarłego Króla w HotA. Nie usuwa istniejących artefaktów ani ich premii."
+	"polish" : {
+		"name" : "HotA – zakaz składania Heart",
+		"description" : "Wyłącza składanie i rozkładanie Serca Cienia przy aktywnym zakazie składania Płaszcza Nieumarłego Króla w HotA. Nie usuwa istniejących artefaktów ani ich premii."
 	},
-	"german": {
-		"name": "HotA – Herz-Kombinationsverbot",
-		"description": "Deaktiviert das Zusammensetzen und Zerlegen des Herzens des Schattens, wenn HotAs Verbot des Umhangs des untoten Königs aktiv ist. Vorhandene Artefakte und ihre Boni bleiben erhalten."
+	"german" : {
+		"name" : "HotA – Herz-Kombinationsverbot",
+		"description" : "Deaktiviert das Zusammensetzen und Zerlegen des Herzens des Schattens, wenn HotAs Verbot des Umhangs des untoten Königs aktiv ist. Vorhandene Artefakte und ihre Boni bleiben erhalten."
 	},
-	"french": {
-		"name": "HotA – restriction du Cœur",
-		"description": "Interdit l’assemblage et le démontage du Cœur de l’ombre lorsque l’interdiction de la Cape du roi des morts-vivants de HotA est active. Les artefacts existants et leurs bonus restent inchangés."
+	"french" : {
+		"name" : "HotA – restriction du Cœur",
+		"description" : "Interdit l’assemblage et le démontage du Cœur de l’ombre lorsque l’interdiction de la Cape du roi des morts-vivants de HotA est active. Les artefacts existants et leurs bonus restent inchangés."
 	},
-	"czech": {
-		"name": "HotA – zákaz skládání Srdce",
-		"description": "Zakazuje složení a rozložení Srdce stínu, pokud je aktivní zákaz Pláště nemrtvého krále v HotA. Již existující artefakty a jejich bonusy zůstávají beze změny."
+	"czech" : {
+		"name" : "HotA – zákaz skládání Srdce",
+		"description" : "Zakazuje složení a rozložení Srdce stínu, pokud je aktivní zákaz Pláště nemrtvého krále v HotA. Již existující artefakty a jejich bonusy zůstávají beze změny."
 	},
-	"russian": {
-		"name": "HotA — запрет сборки Сердца",
-		"description": "Запрещает сборку и разборку Сердца Тени, когда в HotA включён запрет сборки Плаща Короля нежити. Существующие артефакты и их бонусы сохраняются."
+	"russian" : {
+		"name" : "HotA — запрет сборки Сердца",
+		"description" : "Запрещает сборку и разборку Сердца Тени, когда в HotA включён запрет сборки Плаща Короля нежити. Существующие артефакты и их бонусы сохраняются."
 	},
-	"chinese": {
-		"name": "HotA — 暗影之心组合限制",
-		"description": "启用 HotA 的鬼王斗篷组合禁令时，禁止组合及拆分暗影之心。已有宝物及其加成保持不变。"
+	"chinese" : {
+		"name" : "HotA — 暗影之心组合限制",
+		"description" : "启用 HotA 的鬼王斗篷组合禁令时，禁止组合及拆分暗影之心。已有宝物及其加成保持不变。"
 	}
 }

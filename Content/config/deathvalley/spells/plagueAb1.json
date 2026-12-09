@@ -61,7 +61,6 @@
 					"timed" : {
 						"type" : "core:timed",
 						"bonus" : {
-
 							"plagueProgression" : {
 								"type" : "BATTLE_EVENT_TRIGGER",
 								"subtype" : "death-valley-town:plagueProgression",

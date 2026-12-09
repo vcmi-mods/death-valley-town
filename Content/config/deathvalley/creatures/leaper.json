@@ -1,5 +1,6 @@
 {
 	"leaper" : {
+		"description" : "The upgraded undead hound is sturdier and faster, useful for screening and blocking enemy shooters. Draigoth can convert Skeletons and Skeleton Warriors into these creatures for free.",
 		"name" : {
 			"plural" : "Grave Beasts",
 			"singular" : "Grave Beast"
@@ -141,10 +142,10 @@
 			},
 			{
 				"bonus" : {
-					"type" : "COMBAT_EVENT_TRIGGER",
+					"type" : "BATTLE_EVENT_TRIGGER",
 					"subtype" : "enchanted",
 					"addInfo" : {
-						"spell" : "airShield"
+						"spell" : "core:airShield"
 					}
 				},
 				"values" : [
@@ -163,7 +164,7 @@
 			{
 				"bonus" : {
 					"type" : "SPELL_IMMUNITY",
-					"subtype" : "dispel"
+					"subtype" : "core:dispel"
 				},
 				"values" : [
 					0,

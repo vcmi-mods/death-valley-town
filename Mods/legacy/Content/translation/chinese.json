@@ -1,5 +1,23 @@
 {
-    "mapObject.death-valley-town.creatureGeneratorCommon.dvPyramid.name": "金字塔",
-    "mapObject.death-valley-town.creatureGeneratorCommon.dvTemple.name": "死亡峡谷",
-    "mapObject.death-valley-town.creatureGeneratorCommon.dvValley.name": "鬼庙"
+	"mapObject.death-valley-town.creatureGeneratorCommon.dvPyramid.name" : "金字塔",
+	"mapObject.death-valley-town.creatureGeneratorCommon.dvTemple.name" : "死亡峡谷",
+	"mapObject.death-valley-town.creatureGeneratorCommon.dvValley.name" : "鬼庙",
+	"building.death-valley-town.deathvalley.special2.name" : "死亡骑士雕像",
+	"building.death-valley-town.deathvalley.special2.description" : "使来访英雄幸运+2，持续到本周结束。",
+	"building.death-valley-town.deathvalley.grail.name" : "玻璃金字塔",
+	"building.death-valley-town.deathvalley.grail.description" : "每周生物产量提高50%，每天额外提供5000金币。永久解锁影妖作为来访英雄的招魂目标；仅有升级部队位置时可改为女妖。",
+	"building.death-valley-town.deathvalley.dwellingLvl3.name" : "尖塔",
+	"building.death-valley-town.deathvalley.dwellingLvl3.description" : "可以招募遭弃者。",
+	"building.death-valley-town.deathvalley.dwellingUpLvl3.name" : "高级尖塔",
+	"building.death-valley-town.deathvalley.dwellingUpLvl3.description" : "可以招募厌弃者。",
+	"building.death-valley-town.deathvalley.dwellingLvl4.name" : "鬼庙",
+	"building.death-valley-town.deathvalley.dwellingLvl4.description" : "可以招募影妖。",
+	"building.death-valley-town.deathvalley.dwellingUpLvl4.name" : "高级鬼庙",
+	"building.death-valley-town.deathvalley.dwellingUpLvl4.description" : "可以招募女妖。",
+	"building.death-valley-town.deathvalley.dwellingLvl7.name" : "死亡峡谷",
+	"building.death-valley-town.deathvalley.dwellingLvl7.description" : "可以招募骸骨巨人。",
+	"building.death-valley-town.deathvalley.dwellingUpLvl7.name" : "高级死亡峡谷",
+	"building.death-valley-town.deathvalley.dwellingUpLvl7.description" : "可以招募亡灵巨人。",
+	"building.death-valley-town.deathvalley.grail.rewards.0" : "{玻璃金字塔}\n\n神秘建筑永久解锁影妖作为招魂目标。",
+	"building.death-valley-town.deathvalley.special2.rewards.0" : "{死亡骑士雕像}\n\n使来访英雄幸运+2，持续到本周结束。"
 }

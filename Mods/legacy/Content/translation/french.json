@@ -1,0 +1,20 @@
+{
+	"building.death-valley-town.deathvalley.special2.name" : "Statue du chevalier de la mort",
+	"building.death-valley-town.deathvalley.special2.description" : "Accorde +2 en chance aux héros en visite jusqu’à la fin de la semaine.",
+	"building.death-valley-town.deathvalley.grail.name" : "Pyramide de verre",
+	"building.death-valley-town.deathvalley.grail.description" : "Augmente de 50 % la croissance hebdomadaire des créatures et fournit 5000 pièces d’or supplémentaires par jour. Débloque définitivement les Ombres comme cible de la nécromancie des héros en visite ; les Banshees peuvent être relevées si seule leur troupe améliorée dispose de place.",
+	"building.death-valley-town.deathvalley.dwellingLvl3.name" : "Clocher",
+	"building.death-valley-town.deathvalley.dwellingLvl3.description" : "Permet de recruter : Parias.",
+	"building.death-valley-town.deathvalley.dwellingUpLvl3.name" : "Amélioré : Clocher",
+	"building.death-valley-town.deathvalley.dwellingUpLvl3.description" : "Permet de recruter : Lépreux.",
+	"building.death-valley-town.deathvalley.dwellingLvl4.name" : "Temple hanté",
+	"building.death-valley-town.deathvalley.dwellingLvl4.description" : "Permet de recruter : Ombres.",
+	"building.death-valley-town.deathvalley.dwellingUpLvl4.name" : "Amélioré : Temple hanté",
+	"building.death-valley-town.deathvalley.dwellingUpLvl4.description" : "Permet de recruter : Banshees.",
+	"building.death-valley-town.deathvalley.dwellingLvl7.name" : "Canyon de la mort",
+	"building.death-valley-town.deathvalley.dwellingLvl7.description" : "Permet de recruter : Golems d’os.",
+	"building.death-valley-town.deathvalley.dwellingUpLvl7.name" : "Amélioré : Canyon de la mort",
+	"building.death-valley-town.deathvalley.dwellingUpLvl7.description" : "Permet de recruter : Golems fantômes.",
+	"building.death-valley-town.deathvalley.grail.rewards.0" : "{Pyramide de verre}\n\nLa structure mystérieuse débloque définitivement les Ombres comme cible de la nécromancie.",
+	"building.death-valley-town.deathvalley.special2.rewards.0" : "{Statue du chevalier de la mort}\n\nAccorde +2 en chance aux héros en visite jusqu’à la fin de la semaine."
+}

@@ -1,0 +1,88 @@
+{
+	"death-valley-town:a_dvBarraka" : {
+		"specialty" : {
+			"stepSize" : 20
+		},
+		"texts" : {
+			"specialty" : {
+				"description" : "Increases the Speed of Shades and Banshees by 1 and their Attack and Defense by 20% for every 4 hero levels (rounded up).",
+				"tooltip" : "Increases the Speed of Shades and Banshees by 1 and their Attack and Defense by 20% for every 4 hero levels (rounded up)."
+			}
+		}
+	},
+	"death-valley-town:a_dvDreygo" : {
+		"specialty" : {
+			"stepSize" : 20
+		},
+		"texts" : {
+			"specialty" : {
+				"description" : "Increases the Speed of Outcasts and Lepers by 1 and their Attack and Defense by 20% for every 3 hero levels (rounded up).",
+				"tooltip" : "Increases the Speed of Outcasts and Lepers by 1 and their Attack and Defense by 20% for every 3 hero levels (rounded up)."
+			}
+		}
+	},
+	"death-valley-town:a_dvSylvanus" : {
+		"specialty" : {
+			"stepSize" : 20
+		},
+		"texts" : {
+			"specialty" : {
+				"description" : "Increases the Speed of Dark Witches and Night Witches by 1 and their Attack and Defense by 20% for every 5 hero levels (rounded up).",
+				"tooltip" : "Increases the Speed of Dark Witches and Night Witches by 1 and their Attack and Defense by 20% for every 5 hero levels (rounded up)."
+			}
+		}
+	},
+	"death-valley-town:m_SdvdarkNova" : {
+		"specialty" : {
+			"stepSize" : 20
+		},
+		"texts" : {
+			"specialty" : {
+				"description" : "Increases the Speed of Reapers and Grim Reapers by 1 and their Attack and Defense by 20% for every 6 hero levels (rounded up).",
+				"tooltip" : "Increases the Speed of Reapers and Grim Reapers by 1 and their Attack and Defense by 20% for every 6 hero levels (rounded up)."
+			}
+		}
+	},
+	"death-valley-town:a_dvCrightoth" : {
+		"specialty" : {
+			"stepSize" : 30,
+			"creatureLevel" : 5
+		},
+		"texts" : {
+			"specialty" : {
+				"description" : "Increases the Speed of Ballistas by 1 and their Attack and Defense by 30% for every 5 hero levels (rounded up).",
+				"tooltip" : "Increases the Speed of Ballistas by 1 and their Attack and Defense by 30% for every 5 hero levels (rounded up)."
+			}
+		}
+	},
+	"death-valley-town:m_dvAgorratha" : {
+		"specialty" : {
+			"bonuses" : {
+				"deathRipple" : {
+					"val" : 5
+				}
+			}
+		},
+		"texts" : {
+			"specialty" : {
+				"description" : "Death Ripple: effect increased by 5% for each complete N hero levels, where N is the target creature tier (minimum 1).",
+				"tooltip" : "Death Ripple: effect increased by 5% for each complete N hero levels, where N is the target creature tier (minimum 1)."
+			}
+		}
+	},
+	"death-valley-town:m_dvMinerva" : {
+		"specialty" : {
+			"bonuses" : {
+				"animateDead" : {
+					"val" : 5
+				}
+			}
+		},
+		"texts" : {
+			"specialty" : {
+				"description" : "Animate Dead: effect increased by 5% for each complete N hero levels, where N is the target creature tier (minimum 1).",
+				"tooltip" : "Animate Dead: effect increased by 5% for each complete N hero levels, where N is the target creature tier (minimum 1)."
+			}
+		}
+	}
+}

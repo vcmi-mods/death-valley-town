@@ -1,5 +1,6 @@
 {
 	"ghostgolem" : {
+		"description" : "Heavy undead fighters have a 25% chance after attacking to inflict Unholy Aura on susceptible targets, reducing morale and luck by 3 for three rounds. Reapplication refreshes duration without stacking. Like Bone Golems, they are vulnerable to Slayer.",
 		"name" : {
 			"plural" : "Ghost Golems",
 			"singular" : "Ghost Golem"

@@ -1,0 +1,5 @@
+{
+	"skill.death-valley-town.dv_necromancy.description.basic" : "{Hexerei de base}\n\nL'Hexerei de base permet à 5% des créatures tuées au combat d'être ramenées d'entre les morts sous forme de Chiens Squelettes.",
+	"skill.death-valley-town.dv_necromancy.description.advanced" : "{Hexerei avancé}\n\nHexerei avancé permet à 10% des créatures tuées au combat d'être ramenées d'entre les morts sous forme de Chiens Squelettes.",
+	"skill.death-valley-town.dv_necromancy.description.expert" : "{Expert Hexerei}\n\nExpert Hexerei permet à 15% des créatures tuées au combat d'être ramenées d'entre les morts sous forme de Chiens Squelettes."
+}

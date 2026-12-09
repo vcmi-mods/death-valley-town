@@ -1,5 +1,6 @@
 {
 	"gghost" : {
+		"description" : "Flying undead can bypass obstacles and threaten exposed shooters. The town's Grail grants visiting heroes the ability to raise Shades when they have a source of necromancy power.",
 		"name" : {
 			"plural" : "Shades",
 			"singular" : "Shade"
@@ -131,7 +132,7 @@
 			{
 				"bonus" : {
 					"type" : "SPELL_BEFORE_ATTACK",
-					"subtype" : "spell.weakness",
+					"subtype" : "core:weakness",
 					"addInfo" : [
 						3,
 						2

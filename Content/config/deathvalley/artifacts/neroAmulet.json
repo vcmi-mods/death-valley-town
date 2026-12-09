@@ -4,22 +4,26 @@
 			"skeleton" : {
 				"type" : "IMPROVED_NECROMANCY",
 				"subtype" : "skeleton",
-				"addInfo" : 0
+				"addInfo" : 0,
+				"val" : 0
 			},
 			"boneHook" : {
 				"type" : "IMPROVED_NECROMANCY",
 				"subtype" : "boneHook",
-				"addInfo" : 1
+				"addInfo" : 1,
+				"val" : 0
 			},
 			"mums" : {
 				"type" : "IMPROVED_NECROMANCY",
 				"subtype" : "mums",
-				"addInfo" : 2
+				"addInfo" : 2,
+				"val" : 0
 			},
 			"banshee" : {
 				"type" : "IMPROVED_NECROMANCY",
 				"subtype" : "banshee",
-				"addInfo" : 3
+				"addInfo" : 3,
+				"val" : 0
 			}
 		},
 		"class" : "RELIC",
@@ -30,7 +34,7 @@
 		},
 		"slot" : "NECK",
 		"text" : {
-			"description" : "{Heart of the Shadow}\r\n\r\nHeart of the Shadow allows to raise stronger undead units. The level of skill determines what type is resurrected. Basic: Bone Archers, Advanced: Outcasts, Expert: Dark Witches",
+			"description" : "{Heart of the Shadow}\n\nGrants +30 percentage points to necromancy through its three components and unlocks stronger undead. Without a necromancy skill: Skeletons. Combined Necromancy and Hexerei mastery determines the highest unlocked tier: 1 — Bone Archers; 2 — Outcasts; 3 or more — Dark Witches. Other necromancy sources may unlock stronger creatures.",
 			"event" : "You have found a strange amulet from the tomb. It will bring great benefits for you.",
 			"name" : "Heart of the Shadow"
 		},

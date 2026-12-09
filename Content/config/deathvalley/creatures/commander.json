@@ -1,5 +1,6 @@
 {
 	"commander" : {
+		"description" : "An undead commander who occupies two hexes, can cast expert Fortune once per battle and reduces incoming spell damage by 5%. Its commander skills can further change its combat role.",
 		"name" : {
 			"plural" : "Death Lords",
 			"singular" : "Death Lord"

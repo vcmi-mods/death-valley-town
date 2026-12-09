@@ -33,14 +33,15 @@
 			}
 		],
 		"specialty" : {
-			"creature" : "banshee"
+			"creature" : "banshee",
+			"stepSize" : 5
 		},
 		"texts" : {
 			"biography" : "Sylvanus is the queen of all witches. A fierce warrior in her own right, she leads her devoted armies with skill and grace, conducting them with a tactical precision that is the envy of many of her opponents.",
 			"name" : "Sylvanus",
 			"specialty" : {
-				"description" : "Increases the Attack and Defence of any Dark Witches and Night Witches for each level attained after 5th level.",
-				"tooltip" : "Increases the Attack and Defence of any Dark Witches and Night Witches for each level attained after 5th level.",
+				"description" : "Increases the Speed of Dark Witches and Night Witches by 1 and their Attack and Defense by 5% for every 5 hero levels (rounded up).",
+				"tooltip" : "Increases the Speed of Dark Witches and Night Witches by 1 and their Attack and Defense by 5% for every 5 hero levels (rounded up).",
 				"name" : "Dark Witches"
 			}
 		}

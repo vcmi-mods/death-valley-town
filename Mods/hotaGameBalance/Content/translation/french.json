@@ -1,0 +1,16 @@
+{
+	"hero.death-valley-town.a_dvBarraka.specialty.description" : "Ombres et Banshees : vitesse +1, attaque et défense +20% par tranche de 4 niveaux du héros (arrondie au supérieur).",
+	"hero.death-valley-town.a_dvBarraka.specialty.tooltip" : "Ombres et Banshees : vitesse +1, attaque et défense +20% par tranche de 4 niveaux du héros (arrondie au supérieur).",
+	"hero.death-valley-town.a_dvDreygo.specialty.description" : "Parias et Lépreux : vitesse +1, attaque et défense +20% par tranche de 3 niveaux du héros (arrondie au supérieur).",
+	"hero.death-valley-town.a_dvDreygo.specialty.tooltip" : "Parias et Lépreux : vitesse +1, attaque et défense +20% par tranche de 3 niveaux du héros (arrondie au supérieur).",
+	"hero.death-valley-town.a_dvSylvanus.specialty.description" : "Sorcières Noires et Sorcières de la Nuit : vitesse +1, attaque et défense +20% par tranche de 5 niveaux du héros (arrondie au supérieur).",
+	"hero.death-valley-town.a_dvSylvanus.specialty.tooltip" : "Sorcières Noires et Sorcières de la Nuit : vitesse +1, attaque et défense +20% par tranche de 5 niveaux du héros (arrondie au supérieur).",
+	"hero.death-valley-town.m_SdvdarkNova.specialty.description" : "Moissonneuses et Faucheuses : vitesse +1, attaque et défense +20% par tranche de 6 niveaux du héros (arrondie au supérieur).",
+	"hero.death-valley-town.m_SdvdarkNova.specialty.tooltip" : "Moissonneuses et Faucheuses : vitesse +1, attaque et défense +20% par tranche de 6 niveaux du héros (arrondie au supérieur).",
+	"hero.death-valley-town.a_dvCrightoth.specialty.description" : "Balistes : vitesse +1, attaque et défense +30 % par tranche de 5 niveaux du héros (arrondie au supérieur).",
+	"hero.death-valley-town.a_dvCrightoth.specialty.tooltip" : "Balistes : vitesse +1, attaque et défense +30 % par tranche de 5 niveaux du héros (arrondie au supérieur).",
+	"hero.death-valley-town.m_dvAgorratha.specialty.description" : "Onde mortelle : effet augmenté de 5 % par tranche complète de N niveaux du héros, N étant le niveau de la créature ciblée (au minimum 1).",
+	"hero.death-valley-town.m_dvAgorratha.specialty.tooltip" : "Onde mortelle : effet augmenté de 5 % par tranche complète de N niveaux du héros, N étant le niveau de la créature ciblée (au minimum 1).",
+	"hero.death-valley-town.m_dvMinerva.specialty.description" : "Animation des morts : effet augmenté de 5 % par tranche complète de N niveaux du héros, N étant le niveau de la créature ciblée (au minimum 1).",
+	"hero.death-valley-town.m_dvMinerva.specialty.tooltip" : "Animation des morts : effet augmenté de 5 % par tranche complète de N niveaux du héros, N étant le niveau de la créature ciblée (au minimum 1)."
+}

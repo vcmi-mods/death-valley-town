@@ -43,9 +43,9 @@
 		"specialty" : {
 			"bonuses" : {
 				"clone" : {
-					"addInfo" : 3,
 					"subtype" : "clone",
-					"type" : "SPECIAL_FIXED_VALUE_ENCHANT"
+					"type" : "SPELL",
+					"val" : 3
 				}
 			}
 		},

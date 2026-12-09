@@ -1,64 +1,29 @@
 {
-	"death-valley-town:deathvalley" : {
-		"town" : {
-			"buildings" : {
-				"special2#override" : {
-					"description" : "The Death Knight Statuary adds +2 to Luck for visiting hero.",
-					"name" : "Death Knight Statuary",
-					"cost" : {
-						"gold" : 2000,
-						"ore" : 5
-					},
-					"configuration" : {
-						"visitMode" : "bonus",
-						"rewards" : [
-							{
-								"message" : "A sinister aura fills the air. The Death Knight Statuary's power bestows your hero with +2 Luck for the end of the week, tipping the scales of fate in your favor.",
-								"bonuses" : [
-									{
-										"type" : "LUCK",
-										"val" : 2,
-										"valueType" : "ADDITIVE_VALUE",
-										"duration" : "ONE_WEEK"
-									}
-								]
-							}
-						]
-					}
+	"death-valley-town:deathvalley": {
+		"town": {
+			"buildings": {
+				"extraTownHall": {
+					"description": "Valley",
+					"name": "Valley"
 				},
-				"grail#override" : {
-					"description" : "The presence of the Glass Pyramid increases weekly creature generation by 50%, provides your empire with an additional 5000 gold each day. It will also change types of resurrected creatures (Shades or Banshees) from all visiting heroes.",
-					"name" : "Glass Pyramid",
-					"bonuses" : [
-						{
-							"duration" : "PERMANENT",
-							"type" : "IMPROVED_NECROMANCY",
-							"subtype" : "gghost"
-						}
-					]
+				"extraCityHall": {
+					"description": "Flag",
+					"name": "Flag"
 				},
-				"extraTownHall" : {
-					"description" : "Valley",
-					"name" : "Valley"
+				"extraCapitol": {
+					"description": "Birds",
+					"name": "Birds"
 				},
-				"extraCityHall" : {
-					"description" : "Flag",
-					"name" : "Flag"
+				"dwellingLvl3": {
+					"description": "The Steeple allows you to recruit Outcasts.",
+					"name": "Steeple"
 				},
-				"extraCapitol" : {
-					"description" : "Birds",
-					"name" : "Birds"
+				"dwellingLvl4": {
+					"description": "The Haunted Temple allows you to recruit Shades.",
+					"name": "Haunted Temple"
 				},
-				"dwellingLvl3" : {
-					"description" : "The Steeple allows you to recruit Outcasts.",
-					"name" : "Steeple"
-				},
-				"dwellingLvl4" : {
-					"description" : "The Haunted Temple allows you to recruit Shades.",
-					"name" : "Haunted Temple"
-				},
-				"dwellingLvl6" : {
-					"requires" : [
+				"dwellingLvl6": {
+					"requires": [
 						"allOf",
 						[
 							"dwellingLvl4"
@@ -68,83 +33,134 @@
 						]
 					]
 				},
-				"dwellingLvl7" : {
-					"description" : "The Canyon of Death allows you to recruit Bone Golems.",
-					"name" : "Canyon of Death",
-					"cost" : {
-						"gold" : 12000,
-						"wood" : 15,
-						"ore" : 15,
-						"mercury" : 10
+				"dwellingLvl7": {
+					"description": "The Canyon of Death allows you to recruit Bone Golems.",
+					"name": "Canyon of Death",
+					"cost": {
+						"gold": 12000,
+						"wood": 15,
+						"ore": 15,
+						"mercury": 10
 					},
-					"requires" : [
+					"requires": [
 						"dwellingLvl6"
 					]
 				},
-				"dwellingUpLvl3" : {
-					"description" : "The Upgraded Steeple allows you to recruit Lepers.",
-					"name" : "Upg. Steeple"
+				"dwellingUpLvl3": {
+					"description": "The Upgraded Steeple allows you to recruit Lepers.",
+					"name": "Upg. Steeple"
 				},
-				"dwellingUpLvl4" : {
-					"description" : "The Upgraded Haunted Temple allows you to recruit Banshees.",
-					"name" : "Upg. Haunted Temple"
+				"dwellingUpLvl4": {
+					"description": "The Upgraded Haunted Temple allows you to recruit Banshees.",
+					"name": "Upg. Haunted Temple"
 				},
-				"dwellingUpLvl6" : {
-					"requires" : [
+				"dwellingUpLvl6": {
+					"requires": [
 						"dwellingUpLvl5"
 					],
-					"upgrades" : "dwellingLvl6"
+					"upgrades": "dwellingLvl6"
 				},
-				"dwellingUpLvl7" : {
-					"description" : "The Upgraded Canyon of Death allows you to recruit Ghost Golems.",
-					"name" : "Upg. Canyon of Death",
-					"cost" : {
-						"ore" : 10,
-						"gold" : 15000,
-						"wood" : 10,
-						"mercury" : 20
+				"dwellingUpLvl7": {
+					"description": "The Upgraded Canyon of Death allows you to recruit Ghost Golems.",
+					"name": "Upg. Canyon of Death",
+					"cost": {
+						"ore": 10,
+						"gold": 15000,
+						"wood": 10,
+						"mercury": 20
 					},
-					"requires" : [
+					"requires": [
 						"dwellingUpLvl6"
 					],
-					"upgrades" : "dwellingLvl7"
+					"upgrades": "dwellingLvl7"
+				},
+				"special2": {
+					"description": "The Death Knight Statuary grants visiting heroes +2 Luck until the end of the week.",
+					"name": "Death Knight Statuary",
+					"cost": {
+						"gold": 2000,
+						"ore": 5
+					},
+					"manualHeroVisit": false,
+					"configuration#override": {
+						"visitMode": "bonus",
+						"rewards": [
+							{
+								"message": "A sinister aura fills the air. The Death Knight Statuary's power bestows your hero with +2 Luck for the end of the week, tipping the scales of fate in your favor.",
+								"bonuses": [
+									{
+										"type": "LUCK",
+										"val": 2,
+										"valueType": "ADDITIVE_VALUE",
+										"duration": "ONE_WEEK"
+									}
+								]
+							}
+						]
+					}
+				},
+				"grail": {
+					"description": "Increases weekly creature growth by 50% and provides 5000 extra gold per day. Permanently unlocks Shades as a necromancy target for visiting heroes. Banshees may be raised instead when only their upgraded stack has room.",
+					"name": "Glass Pyramid",
+					"mode": "grail",
+					"produce": {
+						"gold": 5000
+					},
+					"configuration#override": {
+						"visitMode": "hero",
+						"rewards": [
+							{
+								"message": "{Glass Pyramid}\r\n\r\nThe mysterious Glass Pyramid permanently enhances your necromancy.",
+								"bonuses": [
+									{
+										"duration": "PERMANENT",
+										"type": "IMPROVED_NECROMANCY",
+										"subtype": "death-valley-town:gghost",
+										"val": 0,
+										"addInfo": 0
+									}
+								]
+							}
+						]
+					}
 				}
 			},
-			"structures" : {
-				"resourceSilo" : {
-					"z" : 2
+			"structures": {
+				"resourceSilo": {
+					"z": 2
 				},
-				"blacksmith" : {
-					"z" : 4
+				"blacksmith": {
+					"z": 4
 				},
-				"extraTownHall" : {
-					"animation" : "deathvalley/town-screen/buildings/water2.def"
+				"extraTownHall": {
+					"animation": "deathvalley/town-screen/buildings/water2.def"
 				},
-				"dwellingLvl1" : {
-					"z" : 2
+				"dwellingLvl1": {
+					"z": 2
 				},
-				"dwellingLvl2" : {
-					"z" : 1
+				"dwellingLvl2": {
+					"z": 1
 				},
-				"dwellingLvl4" : {
-					"z" : 3
+				"dwellingLvl4": {
+					"z": 3
 				},
-				"dwellingLvl7" : {
-					"z" : 2
+				"dwellingLvl7": {
+					"z": 2
 				},
-				"dwellingUpLvl1" : {
-					"z" : 2
+				"dwellingUpLvl1": {
+					"z": 2
 				},
-				"dwellingUpLvl2" : {
-					"z" : 1
+				"dwellingUpLvl2": {
+					"z": 1
 				},
-				"dwellingUpLvl4" : {
-					"z" : 3
+				"dwellingUpLvl4": {
+					"z": 3
 				},
-				"dwellingUpLvl7" : {
-					"z" : 2
+				"dwellingUpLvl7": {
+					"z": 2
 				}
-			}
+			},
+			"moatAbility": "death-valley-town:deathvalleyMoat"
 		}
 	}
 }

@@ -1,0 +1,20 @@
+{
+	"building.death-valley-town.deathvalley.special2.name" : "Statue des Todesritters",
+	"building.death-valley-town.deathvalley.special2.description" : "Gewährt besuchenden Helden +2 Glück bis zum Ende der Woche.",
+	"building.death-valley-town.deathvalley.grail.name" : "Glaspyramide",
+	"building.death-valley-town.deathvalley.grail.description" : "Erhöht den wöchentlichen Kreaturenzuwachs um 50 % und liefert täglich 5000 zusätzliches Gold. Schaltet Schatten dauerhaft als Nekromantieziel für besuchende Helden frei; Banshees können stattdessen auferstehen, wenn nur im aufgewerteten Trupp Platz ist.",
+	"building.death-valley-town.deathvalley.dwellingLvl3.name" : "Kirchturm",
+	"building.death-valley-town.deathvalley.dwellingLvl3.description" : "Ermöglicht die Rekrutierung: Einbalsamierte.",
+	"building.death-valley-town.deathvalley.dwellingUpLvl3.name" : "Aufg. Kirchturm",
+	"building.death-valley-town.deathvalley.dwellingUpLvl3.description" : "Ermöglicht die Rekrutierung: Verrottete.",
+	"building.death-valley-town.deathvalley.dwellingLvl4.name" : "Gespenstertempel",
+	"building.death-valley-town.deathvalley.dwellingLvl4.description" : "Ermöglicht die Rekrutierung: Schatten.",
+	"building.death-valley-town.deathvalley.dwellingUpLvl4.name" : "Aufg. Gespenstertempel",
+	"building.death-valley-town.deathvalley.dwellingUpLvl4.description" : "Ermöglicht die Rekrutierung: Banshees.",
+	"building.death-valley-town.deathvalley.dwellingLvl7.name" : "Schlucht des Todes",
+	"building.death-valley-town.deathvalley.dwellingLvl7.description" : "Ermöglicht die Rekrutierung: Knochen-Golems.",
+	"building.death-valley-town.deathvalley.dwellingUpLvl7.name" : "Aufg. Schlucht des Todes",
+	"building.death-valley-town.deathvalley.dwellingUpLvl7.description" : "Ermöglicht die Rekrutierung: Geister-Golems.",
+	"building.death-valley-town.deathvalley.grail.rewards.0" : "{Glaspyramide}\n\nDas geheimnisvolle Bauwerk schaltet Schatten dauerhaft als Nekromantieziel frei.",
+	"building.death-valley-town.deathvalley.special2.rewards.0" : "{Statue des Todesritters}\n\nGewährt besuchenden Helden +2 Glück bis zum Ende der Woche."
+}

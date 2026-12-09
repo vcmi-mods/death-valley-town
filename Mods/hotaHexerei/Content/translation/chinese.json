@@ -1,0 +1,5 @@
+{
+	"skill.death-valley-town.dv_necromancy.description.basic" : "{初级招魂术}\n敌方部队战斗中阵亡的5%变为己方骸骨犬。",
+	"skill.death-valley-town.dv_necromancy.description.advanced" : "{中级招魂术}\n敌方部队战斗中阵亡的10%变为己方骸骨犬。",
+	"skill.death-valley-town.dv_necromancy.description.expert" : "{高级招魂术}\n敌方部队战斗中阵亡的15%变为己方骸骨犬。"
+}

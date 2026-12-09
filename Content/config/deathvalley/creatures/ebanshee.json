@@ -1,5 +1,6 @@
 {
 	"ebanshee" : {
+		"description" : "Upgraded undead shooters retain Weakness after attacking and can cast expert Animate Dead once per battle. Their spell restores up to 20 HP per caster, making them valuable support for other undead stacks.",
 		"name" : {
 			"plural" : "Night Witches",
 			"singular" : "Night Witch"

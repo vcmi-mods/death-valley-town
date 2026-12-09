@@ -1,5 +1,6 @@
 {
 	"skel2" : {
+		"description" : "This additional undead shooter is the upgrade of Skeleton Guard. Its inherent 10% general damage reduction helps it survive, but it benefits from protection against melee attackers.",
 		"name" : {
 			"plural" : "Skeleton Mages",
 			"singular" : "Skeleton Mage"
@@ -77,6 +78,7 @@
 		"abilities" : {
 			"Spirit" : {
 				"type" : "GENERAL_DAMAGE_REDUCTION",
+				"subtype" : "damageTypeAll",
 				"val" : 10
 			},
 			"canshoot" : {
@@ -196,10 +198,10 @@
 			},
 			{
 				"bonus" : {
-					"type" : "COMBAT_EVENT_TRIGGER",
+					"type" : "BATTLE_EVENT_TRIGGER",
 					"subtype" : "enchanted",
 					"addInfo" : {
-						"spell" : "airShield"
+						"spell" : "core:airShield"
 					}
 				},
 				"values" : [
@@ -218,7 +220,7 @@
 			{
 				"bonus" : {
 					"type" : "SPELL_IMMUNITY",
-					"subtype" : "spell.dispel"
+					"subtype" : "core:dispel"
 				},
 				"values" : [
 					0,

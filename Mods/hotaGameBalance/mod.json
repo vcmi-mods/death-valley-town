@@ -1,0 +1,52 @@
+{
+	"name" : "HotA Hero Balance compatibility",
+	"description" : "Adapts Death Valley creature and damage/healing spell specialties to HotA Game Balance.",
+	"modType" : "Compatibility",
+	"version" : "1.0.0",
+	"author" : "VCMI ROFL and Turbanellos(Ben Yan), Andruids",
+	"compatibility" : {
+		"min" : "1.8.0"
+	},
+	"depends" : [
+		"death-valley-town",
+		"hota.gameBalance.heroes"
+	],
+	"heroes" : [
+		"config/heroes.json"
+	],
+	"translations" : [
+		"translation/english.json"
+	],
+	"polish" : {
+		"translations" : [
+			"translation/polish.json"
+		],
+		"name" : "Kompatybilność balansu bohaterów HotA",
+		"description" : "Dostosowuje specjalizacje stworzeń oraz zaklęć ofensywnych i leczniczych bohaterów Doliny Śmierci do HotA Game Balance."
+	},
+	"chinese" : {
+		"translations" : [
+			"translation/chinese.json"
+		]
+	},
+	"czech" : {
+		"translations" : [
+			"translation/czech.json"
+		]
+	},
+	"french" : {
+		"translations" : [
+			"translation/french.json"
+		]
+	},
+	"german" : {
+		"translations" : [
+			"translation/german.json"
+		]
+	},
+	"russian" : {
+		"translations" : [
+			"translation/russian.json"
+		]
+	}
+}

@@ -1,5 +1,6 @@
 {
 	"cghost" : {
+		"description" : "Flying undead enchant themselves with Insubstantial at the start of battle. For up to three rounds they reduce physical and spell damage by 100% (physical hits still deal at least 1 damage) and cannot retaliate. Attacking ends protection early.",
 		"name" : {
 			"plural" : "Banshees",
 			"singular" : "Banshee"
@@ -137,7 +138,7 @@
 			{
 				"bonus" : {
 					"type" : "SPELL_BEFORE_ATTACK",
-					"subtype" : "spell.misfortune",
+					"subtype" : "core:misfortune",
 					"addInfo" : [
 						1,
 						2

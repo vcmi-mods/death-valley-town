@@ -1,5 +1,6 @@
 {
 	"flayer" : {
+		"description" : "Upgraded undead archers have more ammunition, durability and speed than Bone Archers. Protect them from melee attackers to maintain ranged pressure.",
 		"name" : {
 			"plural" : "Horror Archers",
 			"singular" : "Horror Archer"
@@ -190,7 +191,7 @@
 			{
 				"bonus" : {
 					"type" : "SPELL_AFTER_ATTACK",
-					"subtype" : "disease",
+					"subtype" : "core:disease",
 					"addInfo" : [
 						1,
 						1

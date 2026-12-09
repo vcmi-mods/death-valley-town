@@ -1,0 +1,20 @@
+{
+	"building.death-valley-town.deathvalley.special2.name" : "Statua Rycerza Śmierci",
+	"building.death-valley-town.deathvalley.special2.description" : "Zapewnia odwiedzającym bohaterom +2 szczęścia do końca tygodnia.",
+	"building.death-valley-town.deathvalley.grail.name" : "Szklana Piramida",
+	"building.death-valley-town.deathvalley.grail.description" : "Zwiększa tygodniowy przyrost stworzeń o 50% i zapewnia dodatkowe 5000 sztuk złota dziennie. Trwale odblokowuje Cienie jako cel nekromancji odwiedzających bohaterów. Banshee mogą być wskrzeszane zamiast nich, gdy dostępne jest tylko miejsce w ulepszonym oddziale.",
+	"building.death-valley-town.deathvalley.dwellingLvl3.name" : "Wieża kościelna",
+	"building.death-valley-town.deathvalley.dwellingLvl3.description" : "Pozwala rekrutować Zabalsamowanych.",
+	"building.death-valley-town.deathvalley.dwellingLvl4.name" : "Nawiedzona Świątynia",
+	"building.death-valley-town.deathvalley.dwellingLvl4.description" : "Pozwala rekrutować Cienie.",
+	"building.death-valley-town.deathvalley.dwellingLvl7.name" : "Kanion Śmierci",
+	"building.death-valley-town.deathvalley.dwellingLvl7.description" : "Pozwala rekrutować Kościane golemy.",
+	"building.death-valley-town.deathvalley.dwellingUpLvl3.name" : "Ul. Wieża kościelna",
+	"building.death-valley-town.deathvalley.dwellingUpLvl3.description" : "Pozwala rekrutować Przegniłych.",
+	"building.death-valley-town.deathvalley.dwellingUpLvl4.name" : "Ul. Nawiedzona Świątynia",
+	"building.death-valley-town.deathvalley.dwellingUpLvl4.description" : "Pozwala rekrutować Banshee.",
+	"building.death-valley-town.deathvalley.dwellingUpLvl7.name" : "Ul. Kanion Śmierci",
+	"building.death-valley-town.deathvalley.dwellingUpLvl7.description" : "Pozwala rekrutować Duchowe golemy.",
+	"building.death-valley-town.deathvalley.special2.rewards.0" : "{Statua Rycerza Śmierci}\n\nZapewnia odwiedzającym bohaterom +2 szczęścia do końca tygodnia.",
+	"building.death-valley-town.deathvalley.grail.rewards.0" : "{Szklana Piramida}\n\nTajemnicza budowla trwale odblokowuje Cienie jako cel nekromancji."
+}

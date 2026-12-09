@@ -1,0 +1,20 @@
+{
+	"building.death-valley-town.deathvalley.special2.name" : "Статуя Рыцаря Смерти",
+	"building.death-valley-town.deathvalley.special2.description" : "Даёт посетившему герою +2 удачи до конца недели.",
+	"building.death-valley-town.deathvalley.grail.name" : "Стеклянная пирамида",
+	"building.death-valley-town.deathvalley.grail.description" : "Увеличивает еженедельный прирост существ на 50% и даёт 5000 дополнительных золотых в день. Навсегда открывает теней как цель некромантии посетивших героев; если место есть только в улучшенном отряде, могут быть подняты банши.",
+	"building.death-valley-town.deathvalley.dwellingLvl3.name" : "Шпиль",
+	"building.death-valley-town.deathvalley.dwellingLvl3.description" : "Позволяет нанимать: забальзамированных.",
+	"building.death-valley-town.deathvalley.dwellingUpLvl3.name" : "Ул. Шпиль",
+	"building.death-valley-town.deathvalley.dwellingUpLvl3.description" : "Позволяет нанимать: гнилостней.",
+	"building.death-valley-town.deathvalley.dwellingLvl4.name" : "Храм призраков",
+	"building.death-valley-town.deathvalley.dwellingLvl4.description" : "Позволяет нанимать: теней.",
+	"building.death-valley-town.deathvalley.dwellingUpLvl4.name" : "Ул. Храм призраков",
+	"building.death-valley-town.deathvalley.dwellingUpLvl4.description" : "Позволяет нанимать: банши.",
+	"building.death-valley-town.deathvalley.dwellingLvl7.name" : "Ущелье Смерти",
+	"building.death-valley-town.deathvalley.dwellingLvl7.description" : "Позволяет нанимать: костяных големов.",
+	"building.death-valley-town.deathvalley.dwellingUpLvl7.name" : "Ул. Ущелье Смерти",
+	"building.death-valley-town.deathvalley.dwellingUpLvl7.description" : "Позволяет нанимать: призрачных големов.",
+	"building.death-valley-town.deathvalley.grail.rewards.0" : "{Стеклянная пирамида}\n\nТаинственное сооружение навсегда открывает теней как цель некромантии.",
+	"building.death-valley-town.deathvalley.special2.rewards.0" : "{Статуя Рыцаря Смерти}\n\nДаёт посетившему герою +2 удачи до конца недели."
+}

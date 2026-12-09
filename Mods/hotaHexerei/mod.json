@@ -1,0 +1,52 @@
+{
+	"name" : "HotA Hexerei compatibility",
+	"description" : "Adjusts Hexerei to the HotA Necromancy balance.",
+	"modType" : "Compatibility",
+	"author" : "VCMI ROFL and Turbanellos(Ben Yan), Andruids",
+	"version" : "1.0.0",
+	"compatibility" : {
+		"min" : "1.8.0"
+	},
+	"depends" : [
+		"death-valley-town",
+		"hota.gamebalance.skills.necromancy"
+	],
+	"skills" : [
+		"config/skills.json"
+	],
+	"translations" : [
+		"translation/english.json"
+	],
+	"polish" : {
+		"translations" : [
+			"translation/polish.json"
+		],
+		"name" : "Kompatybilność Hexerei z HotA",
+		"description" : "Dostosowuje Hexerei do balansu nekromancji HotA."
+	},
+	"chinese" : {
+		"translations" : [
+			"translation/chinese.json"
+		]
+	},
+	"czech" : {
+		"translations" : [
+			"translation/czech.json"
+		]
+	},
+	"french" : {
+		"translations" : [
+			"translation/french.json"
+		]
+	},
+	"german" : {
+		"translations" : [
+			"translation/german.json"
+		]
+	},
+	"russian" : {
+		"translations" : [
+			"translation/russian.json"
+		]
+	}
+}

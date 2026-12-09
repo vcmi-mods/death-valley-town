@@ -1,5 +1,6 @@
 {
 	"mums" : {
+		"description" : "These undead infantry form a sturdy melee line. Heart of the Shadow can unlock them as a necromancy target; their upgrade gains the Plague ability.",
 		"name" : {
 			"plural" : "Outcasts",
 			"singular" : "Outcast"
@@ -110,8 +111,7 @@
 			{
 				"bonus" : {
 					"type" : "SPELL_AFTER_ATTACK",
-					"subtype" : "spell.curse",
-					"val" : 100,
+					"subtype" : "core:curse",
 					"addInfo" : [
 						1,
 						0

@@ -1,5 +1,23 @@
 {
-    "mapObject.death-valley-town.creatureGeneratorCommon.dvPyramid.name": "Zvonice",
-    "mapObject.death-valley-town.creatureGeneratorCommon.dvTemple.name": "Kaňon smrti",
-    "mapObject.death-valley-town.creatureGeneratorCommon.dvValley.name": "Strašidelný chrám"
+	"mapObject.death-valley-town.creatureGeneratorCommon.dvPyramid.name" : "Zvonice",
+	"mapObject.death-valley-town.creatureGeneratorCommon.dvTemple.name" : "Kaňon smrti",
+	"mapObject.death-valley-town.creatureGeneratorCommon.dvValley.name" : "Strašidelný chrám",
+	"building.death-valley-town.deathvalley.special2.name" : "Socha rytíře smrti",
+	"building.death-valley-town.deathvalley.special2.description" : "Přidává navštěvujícím hrdinům +2 ke štěstí do konce týdne.",
+	"building.death-valley-town.deathvalley.grail.name" : "Skleněná pyramida",
+	"building.death-valley-town.deathvalley.grail.description" : "Zvyšuje týdenní přírůstek tvorů o 50 % a denní příjem o 5000 zlaťáků. Trvale odemyká stíny jako cíl nekromancie navštěvujících hrdinů; pokud je místo jen ve vylepšeném oddílu, lze oživit Banshee.",
+	"building.death-valley-town.deathvalley.dwellingLvl3.name" : "Zvonice",
+	"building.death-valley-town.deathvalley.dwellingLvl3.description" : "Umožňuje najímat vyhnance.",
+	"building.death-valley-town.deathvalley.dwellingUpLvl3.name" : "Vyl. Zvonice",
+	"building.death-valley-town.deathvalley.dwellingUpLvl3.description" : "Umožňuje najímat malomocné.",
+	"building.death-valley-town.deathvalley.dwellingLvl4.name" : "Strašidelný chrám",
+	"building.death-valley-town.deathvalley.dwellingLvl4.description" : "Umožňuje najímat stíny.",
+	"building.death-valley-town.deathvalley.dwellingUpLvl4.name" : "Vyl. Strašidelný chrám",
+	"building.death-valley-town.deathvalley.dwellingUpLvl4.description" : "Umožňuje najímat Banshee.",
+	"building.death-valley-town.deathvalley.dwellingLvl7.name" : "Kaňon smrti",
+	"building.death-valley-town.deathvalley.dwellingLvl7.description" : "Umožňuje najímat kostěné golemy.",
+	"building.death-valley-town.deathvalley.dwellingUpLvl7.name" : "Vyl. Kaňon smrti",
+	"building.death-valley-town.deathvalley.dwellingUpLvl7.description" : "Umožňuje najímat přízračné golemy.",
+	"building.death-valley-town.deathvalley.grail.rewards.0" : "{Skleněná pyramida}\n\nTajemná stavba trvale odemyká stíny jako cíl nekromancie.",
+	"building.death-valley-town.deathvalley.special2.rewards.0" : "{Socha rytíře smrti}\n\nPřidává navštěvujícím hrdinům +2 ke štěstí do konce týdne."
 }

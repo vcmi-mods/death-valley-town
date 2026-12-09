@@ -1,0 +1,28 @@
+{
+	"death-valley-town:dv_necromancy" : {
+		"basic" : {
+			"description" : "{Basic Hexerei}\n\nBasic Hexerei allows 5% of the creatures killed in combat to be brought back from the dead as Skeleton Hounds.",
+			"effects" : {
+				"main" : {
+					"val" : 5
+				}
+			}
+		},
+		"advanced" : {
+			"description" : "{Advanced Hexerei}\n\nAdvanced Hexerei allows 10% of the creatures killed in combat to be brought back from the dead as Skeleton Hounds.",
+			"effects" : {
+				"main" : {
+					"val" : 10
+				}
+			}
+		},
+		"expert" : {
+			"description" : "{Expert Hexerei}\n\nExpert Hexerei allows 15% of the creatures killed in combat to be brought back from the dead as Skeleton Hounds.",
+			"effects" : {
+				"main" : {
+					"val" : 15
+				}
+			}
+		}
+	}
+}

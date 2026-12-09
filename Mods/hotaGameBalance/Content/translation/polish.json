@@ -1,0 +1,16 @@
+{
+	"hero.death-valley-town.a_dvBarraka.specialty.description" : "Cienie i Banshee: szybkość +1, atak i obrona +20% za każde 4 poziomy bohatera (liczba przedziałów zaokrąglana w górę).",
+	"hero.death-valley-town.a_dvBarraka.specialty.tooltip" : "Cienie i Banshee: szybkość +1, atak i obrona +20% za każde 4 poziomy bohatera (liczba przedziałów zaokrąglana w górę).",
+	"hero.death-valley-town.a_dvDreygo.specialty.description" : "Zabalsamowani i Przegnili: szybkość +1, atak i obrona +20% za każde 3 poziomy bohatera (liczba przedziałów zaokrąglana w górę).",
+	"hero.death-valley-town.a_dvDreygo.specialty.tooltip" : "Zabalsamowani i Przegnili: szybkość +1, atak i obrona +20% za każde 3 poziomy bohatera (liczba przedziałów zaokrąglana w górę).",
+	"hero.death-valley-town.a_dvSylvanus.specialty.description" : "Mroczne i Nocne Czarownice: szybkość +1, atak i obrona +20% za każde 5 poziomy bohatera (liczba przedziałów zaokrąglana w górę).",
+	"hero.death-valley-town.a_dvSylvanus.specialty.tooltip" : "Mroczne i Nocne Czarownice: szybkość +1, atak i obrona +20% za każde 5 poziomy bohatera (liczba przedziałów zaokrąglana w górę).",
+	"hero.death-valley-town.m_SdvdarkNova.specialty.description" : "Żniwiarze i Ponurzy Żniwiarze: szybkość +1, atak i obrona +20% za każde 6 poziomy bohatera (liczba przedziałów zaokrąglana w górę).",
+	"hero.death-valley-town.m_SdvdarkNova.specialty.tooltip" : "Żniwiarze i Ponurzy Żniwiarze: szybkość +1, atak i obrona +20% za każde 6 poziomy bohatera (liczba przedziałów zaokrąglana w górę).",
+	"hero.death-valley-town.a_dvCrightoth.specialty.description" : "Balista: szybkość +1, atak i obrona +30% za każde 5 poziomów bohatera (liczba przedziałów zaokrąglana w górę).",
+	"hero.death-valley-town.a_dvCrightoth.specialty.tooltip" : "Balista: szybkość +1, atak i obrona +30% za każde 5 poziomów bohatera (liczba przedziałów zaokrąglana w górę).",
+	"hero.death-valley-town.m_dvAgorratha.specialty.description" : "Fala Śmierci: efekt zwiększony o 5% za każde pełne N poziomów bohatera, gdzie N to poziom stworzenia będącego celem (co najmniej 1).",
+	"hero.death-valley-town.m_dvAgorratha.specialty.tooltip" : "Fala Śmierci: efekt zwiększony o 5% za każde pełne N poziomów bohatera, gdzie N to poziom stworzenia będącego celem (co najmniej 1).",
+	"hero.death-valley-town.m_dvMinerva.specialty.description" : "Ożywienie Martwych: efekt zwiększony o 5% za każde pełne N poziomów bohatera, gdzie N to poziom stworzenia będącego celem (co najmniej 1).",
+	"hero.death-valley-town.m_dvMinerva.specialty.tooltip" : "Ożywienie Martwych: efekt zwiększony o 5% za każde pełne N poziomów bohatera, gdzie N to poziom stworzenia będącego celem (co najmniej 1)."
+}

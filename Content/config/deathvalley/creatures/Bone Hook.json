@@ -1,5 +1,6 @@
 {
 	"boneHook" : {
+		"description" : "Undead archers provide early ranged support. Keep them behind a protective melee line; Heart of the Shadow can unlock them as a necromancy target.",
 		"name" : {
 			"plural" : "Bone Archers",
 			"singular" : "Bone Archer"
@@ -193,7 +194,7 @@
 			{
 				"bonus" : {
 					"type" : "SPELL_AFTER_ATTACK",
-					"subtype" : "slow",
+					"subtype" : "core:slow",
 					"addInfo" : [
 						1,
 						1

@@ -1,5 +1,6 @@
 {
 	"banshee" : {
+		"description" : "Undead shooters cast Weakness after attacking susceptible enemies. Use their ranged attacks to soften dangerous melee troops; Heart of the Shadow can unlock them for necromancy.",
 		"name" : {
 			"plural" : "Dark Witches",
 			"singular" : "Dark Witch"

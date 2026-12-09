@@ -44,7 +44,7 @@
 				"cost" : 0,
 				"range" : "0",
 				"power" : 1,
-				"description" : "{Insubstantial}\n\nReduce damage by 100% for 3 turns.",
+				"description" : "{Insubstantial}\n\nReduces physical and spell damage by 100%. Physical attacks may still deal a minimum of 1 damage. The affected Banshee cannot retaliate. Ends when it attacks or after 3 rounds.",
 				//				"aiValue": 70,
 				"targetModifier" : {
 					"smart" : true

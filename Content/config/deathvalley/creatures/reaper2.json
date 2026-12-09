@@ -1,5 +1,6 @@
 {
 	"reaper2" : {
+		"description" : "Flying undead wield Harmful Touch: after a melee attack or retaliation against a susceptible target, they deal extra damage equal to one target creature's maximum HP, independent of the Reaper stack's size. Especially effective against powerful living creatures.",
 		"name" : {
 			"plural" : "Grim Reapers",
 			"singular" : "Grim Reaper"

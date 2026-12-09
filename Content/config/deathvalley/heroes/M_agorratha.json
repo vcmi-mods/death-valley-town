@@ -2,14 +2,12 @@
 	"m_dvAgorratha" : {
 		"class" : "dvNecropriest",
 		"female" : true,
-
 		"images" : {
 			"specialtySmall" : "deathvalley/heroes/agorratha/Un32Deat",
 			"specialtyLarge" : "deathvalley/heroes/agorratha/Un44Deat",
 			"large" : "deathvalley/heroes/agorratha/AgorrathaL.png",
 			"small" : "deathvalley/heroes/agorratha/AgorrathaS.png"
 		},
-
 		"army" : [
 			{
 				"creature" : "skelh",
@@ -49,13 +47,12 @@
 				}
 			}
 		},
-
 		"texts" : {
 			"biography" : "Agorratha is said to hold the very power of death itself, destroying large swaths of her foes with a wave of her hand.",
 			"name" : "Agorratha",
 			"specialty" : {
-				"description" : "Casts Death Ripple with increased effect, based on hero level compared to the level of the target unit.",
-				"tooltip" : "Spell bonus: Death Ripple",
+				"description" : "Death Ripple: effect increased by 3% for each complete N hero levels, where N is the target creature tier (minimum 1).",
+				"tooltip" : "Death Ripple: effect increased by 3% for each complete N hero levels, where N is the target creature tier (minimum 1).",
 				"name" : "Death Ripple"
 			}
 		}

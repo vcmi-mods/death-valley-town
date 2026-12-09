@@ -41,14 +41,15 @@
 			}
 		],
 		"specialty" : {
-			"creature" : "reaper1"
+			"creature" : "reaper1",
+			"stepSize" : 5
 		},
 		"texts" : {
 			"biography" : "Nova lived in Tatalia since a very young age, and she was found for darkness power, which cannot be dominated by witches, since she was eight years old. She believed her power is from a magnificent family and she applies herself to find the consequece. She is called 'Night' by many people because of her lingering dark power.",
 			"name" : "Nova Night",
 			"specialty" : {
-				"description" : "Increases the Attack and Defence of any Reapers and Grim Reapers for each level attained after 6th level.",
-				"tooltip" : "Creature bonus: Reapers.",
+				"description" : "Increases the Speed of Reapers and Grim Reapers by 1 and their Attack and Defense by 5% for every 6 hero levels (rounded up).",
+				"tooltip" : "Increases the Speed of Reapers and Grim Reapers by 1 and their Attack and Defense by 5% for every 6 hero levels (rounded up).",
 				"name" : "Reapers"
 			}
 		}

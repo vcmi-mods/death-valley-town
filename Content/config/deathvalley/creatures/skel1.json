@@ -1,5 +1,6 @@
 {
 	"skel1" : {
+		"description" : "An additional undead melee creature outside the town's seven-tier recruitment line. It upgrades to Skeleton Mage and can appear independently of the town roster.",
 		"name" : {
 			"plural" : "Skeleton Guards",
 			"singular" : "Skeleton Guard"
@@ -162,10 +163,10 @@
 			},
 			{
 				"bonus" : {
-					"type" : "COMBAT_EVENT_TRIGGER",
+					"type" : "BATTLE_EVENT_TRIGGER",
 					"subtype" : "enchanted",
 					"addInfo" : {
-						"spell" : "airShield"
+						"spell" : "core:airShield"
 					}
 				},
 				"values" : [
@@ -184,7 +185,7 @@
 			{
 				"bonus" : {
 					"type" : "SPELL_IMMUNITY",
-					"subtype" : "dispel"
+					"subtype" : "core:dispel"
 				},
 				"values" : [
 					0,

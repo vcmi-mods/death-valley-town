@@ -1,0 +1,16 @@
+{
+	"hero.death-valley-town.a_dvBarraka.specialty.description" : "Schatten und Banshees: Geschwindigkeit +1, Angriff und Verteidigung +20% je 4 Heldenstufen (aufgerundet).",
+	"hero.death-valley-town.a_dvBarraka.specialty.tooltip" : "Schatten und Banshees: Geschwindigkeit +1, Angriff und Verteidigung +20% je 4 Heldenstufen (aufgerundet).",
+	"hero.death-valley-town.a_dvDreygo.specialty.description" : "Einbalsamierte und Verrottete: Geschwindigkeit +1, Angriff und Verteidigung +20% je 3 Heldenstufen (aufgerundet).",
+	"hero.death-valley-town.a_dvDreygo.specialty.tooltip" : "Einbalsamierte und Verrottete: Geschwindigkeit +1, Angriff und Verteidigung +20% je 3 Heldenstufen (aufgerundet).",
+	"hero.death-valley-town.a_dvSylvanus.specialty.description" : "Dunkle Hexen und Nachthexen: Geschwindigkeit +1, Angriff und Verteidigung +20% je 5 Heldenstufen (aufgerundet).",
+	"hero.death-valley-town.a_dvSylvanus.specialty.tooltip" : "Dunkle Hexen und Nachthexen: Geschwindigkeit +1, Angriff und Verteidigung +20% je 5 Heldenstufen (aufgerundet).",
+	"hero.death-valley-town.m_SdvdarkNova.specialty.description" : "Schnitter und Sensenmänner: Geschwindigkeit +1, Angriff und Verteidigung +20% je 6 Heldenstufen (aufgerundet).",
+	"hero.death-valley-town.m_SdvdarkNova.specialty.tooltip" : "Schnitter und Sensenmänner: Geschwindigkeit +1, Angriff und Verteidigung +20% je 6 Heldenstufen (aufgerundet).",
+	"hero.death-valley-town.a_dvCrightoth.specialty.description" : "Ballista: Geschwindigkeit +1, Angriff und Verteidigung +30 % je 5 Heldenstufen (aufgerundet).",
+	"hero.death-valley-town.a_dvCrightoth.specialty.tooltip" : "Ballista: Geschwindigkeit +1, Angriff und Verteidigung +30 % je 5 Heldenstufen (aufgerundet).",
+	"hero.death-valley-town.m_dvAgorratha.specialty.description" : "Todeswelle: Wirkung um 5 % je volle N Heldenstufen erhöht, wobei N die Stufe der Zielkreatur ist (mindestens 1).",
+	"hero.death-valley-town.m_dvAgorratha.specialty.tooltip" : "Todeswelle: Wirkung um 5 % je volle N Heldenstufen erhöht, wobei N die Stufe der Zielkreatur ist (mindestens 1).",
+	"hero.death-valley-town.m_dvMinerva.specialty.description" : "Tote beleben: Wirkung um 5 % je volle N Heldenstufen erhöht, wobei N die Stufe der Zielkreatur ist (mindestens 1).",
+	"hero.death-valley-town.m_dvMinerva.specialty.tooltip" : "Tote beleben: Wirkung um 5 % je volle N Heldenstufen erhöht, wobei N die Stufe der Zielkreatur ist (mindestens 1)."
+}

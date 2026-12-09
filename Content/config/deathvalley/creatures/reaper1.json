@@ -1,5 +1,6 @@
 {
 	"reaper1" : {
+		"description" : "Flying undead shock troops can cross obstacles and engage distant threats. Use their mobility to disrupt enemy ranged units rather than leaving them exposed to concentrated attacks.",
 		"name" : {
 			"plural" : "Reapers",
 			"singular" : "Reaper"

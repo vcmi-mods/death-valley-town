@@ -1,5 +1,23 @@
 {
 	"mapObject.death-valley-town.creatureGeneratorCommon.dvPyramid.name" : "Steeple",
 	"mapObject.death-valley-town.creatureGeneratorCommon.dvTemple.name" : "Canyon of Death",
-	"mapObject.death-valley-town.creatureGeneratorCommon.dvValley.name" : "Haunted Temple"
+	"mapObject.death-valley-town.creatureGeneratorCommon.dvValley.name" : "Haunted Temple",
+	"building.death-valley-town.deathvalley.special2.name" : "Death Knight Statuary",
+	"building.death-valley-town.deathvalley.special2.description" : "The Death Knight Statuary grants visiting heroes +2 Luck until the end of the week.",
+	"building.death-valley-town.deathvalley.grail.name" : "Glass Pyramid",
+	"building.death-valley-town.deathvalley.grail.description" : "Increases weekly creature growth by 50% and provides 5000 extra gold per day. Permanently unlocks Shades as a necromancy target for visiting heroes. Banshees may be raised instead when only their upgraded stack has room.",
+	"building.death-valley-town.deathvalley.dwellingLvl3.name" : "Steeple",
+	"building.death-valley-town.deathvalley.dwellingLvl3.description" : "The Steeple allows you to recruit Outcasts.",
+	"building.death-valley-town.deathvalley.dwellingLvl4.name" : "Haunted Temple",
+	"building.death-valley-town.deathvalley.dwellingLvl4.description" : "The Haunted Temple allows you to recruit Shades.",
+	"building.death-valley-town.deathvalley.dwellingLvl7.name" : "Canyon of Death",
+	"building.death-valley-town.deathvalley.dwellingLvl7.description" : "The Canyon of Death allows you to recruit Bone Golems.",
+	"building.death-valley-town.deathvalley.dwellingUpLvl3.name" : "Upg. Steeple",
+	"building.death-valley-town.deathvalley.dwellingUpLvl3.description" : "The Upgraded Steeple allows you to recruit Lepers.",
+	"building.death-valley-town.deathvalley.dwellingUpLvl4.name" : "Upg. Haunted Temple",
+	"building.death-valley-town.deathvalley.dwellingUpLvl4.description" : "The Upgraded Haunted Temple allows you to recruit Banshees.",
+	"building.death-valley-town.deathvalley.dwellingUpLvl7.name" : "Upg. Canyon of Death",
+	"building.death-valley-town.deathvalley.dwellingUpLvl7.description" : "The Upgraded Canyon of Death allows you to recruit Ghost Golems.",
+	"building.death-valley-town.deathvalley.special2.rewards.0" : "A sinister aura fills the air. The Death Knight Statuary's power bestows your hero with +2 Luck for the end of the week, tipping the scales of fate in your favor.",
+	"building.death-valley-town.deathvalley.grail.rewards.0" : "{Glass Pyramid}\r\n\r\nThe mysterious Glass Pyramid permanently enhances your necromancy."
 }

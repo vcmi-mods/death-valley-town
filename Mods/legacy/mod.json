@@ -1,6 +1,6 @@
 {
 	"name" : "Legacy view",
-	"description" : "This mod restores legacy design of town and related objects.",
+	"description" : "Restores the historical town design and its original building rules.",
 	"author" : "VCMI ROFL and Turbanellos(Ben Yan), Andruids",
 	"contact" : "forum.vcmi.eu",
 	"version" : "1.0",
@@ -11,19 +11,50 @@
 	"keepDisabled" : true,
 	"chinese" : {
 		"name" : "旧版外观",
-		"description" : "此模组将使死亡谷城市和其中建筑物恢复旧版外观。",
+		"description" : "恢复城镇的历史外观和原有建筑规则。",
 		"translations" : [
 			"translation/chinese.json"
 		]
 	},
 	"czech" : {
 		"name" : "Původní vzhled",
-		"description" : "Tato modifikace oboví původní vzhled města a dalších objektů",
+		"description" : "Obnovuje historický vzhled města a původní pravidla výstavby.",
 		"translations" : [
 			"translation/czech.json"
 		]
 	},
 	"objects" : [
 		"config/deathvalley/dwellings"
-	]
+	],
+	"factions" : [
+		"config/deathvalley/town.json"
+	],
+	"translations" : [
+		"translation/english.json"
+	],
+	"polish" : {
+		"name" : "Historyczny wygląd",
+		"description" : "Przywraca historyczny wygląd i mechanikę miasta.",
+		"translations" : [
+			"translation/polish.json"
+		]
+	},
+	"french" : {
+		"translations" : [
+			"translation/french.json"
+		],
+		"description" : "Restaure l’apparence historique de la ville et ses règles de construction originales."
+	},
+	"german" : {
+		"translations" : [
+			"translation/german.json"
+		],
+		"description" : "Stellt das historische Aussehen und die ursprünglichen Bauregeln der Stadt wieder her."
+	},
+	"russian" : {
+		"translations" : [
+			"translation/russian.json"
+		],
+		"description" : "Восстанавливает исторический облик города и первоначальные правила строительства."
+	}
 }

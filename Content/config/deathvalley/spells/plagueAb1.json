@@ -53,7 +53,7 @@
 				"targetModifier" : {
 					"smart" : false
 				},
-				"description" : "{Plague}\n\nNo description.",
+				"description" : "{Plague}\n\nDeals damage in the target area. For 3 rounds, reduces Attack and Defense by 2 and maximum health by 5% initially, 15% at the next round start and 30% at the following round start. Repeated applications refresh the duration without resetting or stacking the health penalty.",
 				"battleEffects" : {
 					"directDamage" : {
 						"type" : "core:damage"
@@ -61,12 +61,15 @@
 					"timed" : {
 						"type" : "core:timed",
 						"bonus" : {
-							"poison" : {
-								"val" : 30,
-								"type" : "POISON",
-								"valueType" : "INDEPENDENT_MAX",
+
+							"plagueProgression" : {
+								"type" : "BATTLE_EVENT_TRIGGER",
+								"subtype" : "death-valley-town:plagueProgression",
+								"val" : 1,
 								"duration" : "N_TURNS",
-								"turns" : 3
+								"turns" : 3,
+								"hidden" : true,
+								"addInfo" : {}
 							},
 							"stackHealth" : {
 								"val" : -5,

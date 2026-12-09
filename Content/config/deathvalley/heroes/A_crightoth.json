@@ -2,14 +2,12 @@
 	"a_dvCrightoth" : {
 		"class" : "dvDeathlord",
 		"female" : false,
-
 		"images" : {
 			"specialtySmall" : "deathvalley/heroes/crightoth/Un32Ball",
 			"specialtyLarge" : "deathvalley/heroes/crightoth/Un44Ball",
-			"large" : "deathvalley/heroes/crightoth/crightothL.png",
-			"small" : "deathvalley/heroes/crightoth/crightothS.png"
+			"large" : "deathvalley/heroes/crightoth/CrightothL.png",
+			"small" : "deathvalley/heroes/crightoth/CrightothS.png"
 		},
-
 		"army" : [
 			{
 				"creature" : "skelh",
@@ -27,7 +25,6 @@
 				"min" : 5
 			}
 		],
-
 		"skills" : [
 			{
 				"level" : "basic",
@@ -40,22 +37,15 @@
 		],
 		"specialty" : {
 			"creature" : "ballista",
-			"bonuses" : {
-				"raiseSkeletons" : {
-					"type" : "IMPROVED_NECROMANCY",
-					"subtype" : "skelh",
-					"addInfo" : [
-						1
-					]
-				}
-			}
+			"creatureLevel" : 5,
+			"stepSize" : 5
 		},
 		"texts" : {
 			"biography" : "Crightoth is the craftiest general in the land. He is the main instructor of the war academy, and when he takes the field he often educates his enemies on why they shouldn't mess with his kingdom.",
 			"name" : "Crightoth",
 			"specialty" : {
-				"description" : "Increses the Attack and Defense skill of any Ballista for each level attained after 4th level.",
-				"tooltip" : "Ballista bonus",
+				"description" : "Increases the Speed of Ballistas by 1 and their Attack and Defense by 5% for every 5 hero levels (rounded up).",
+				"tooltip" : "Increases the Speed of Ballistas by 1 and their Attack and Defense by 5% for every 5 hero levels (rounded up).",
 				"name" : "Ballista"
 			}
 		}

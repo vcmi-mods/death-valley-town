@@ -1,0 +1,5 @@
+{
+	"skill.death-valley-town.dv_necromancy.description.basic" : "{Základní oživení}\n\nZákladní oživení umožňuje přivolat zpět 5% tvorů zabitých v boji jako Kostěné psy.",
+	"skill.death-valley-town.dv_necromancy.description.advanced" : "{Lepší oživení}\n\nLepší pživení umožňuje přivolat zpět 10% tvorů zabitých v boji jako Kostěné psy.",
+	"skill.death-valley-town.dv_necromancy.description.expert" : "{Expertní oživení}\n\nExpert oživení umožňuje přivolat zpět 15% tvorů zabitých v boji jako Kostěné psy."
+}

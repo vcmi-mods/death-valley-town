@@ -1,5 +1,6 @@
 {
 	"commander2" : {
+		"description" : "An alternative undead commander with the same base combat abilities as the Death Lord: two-hex size, expert Fortune once per battle and 5% spell damage reduction. Its commander skills can further change its combat role.",
 		"name" : {
 			"plural" : "Tormentors",
 			"singular" : "Tormentor"

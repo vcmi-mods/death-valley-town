@@ -2,14 +2,12 @@
 	"m_dvMinerva" : {
 		"class" : "dvNecropriest",
 		"female" : true,
-
 		"images" : {
 			"specialtySmall" : "deathvalley/heroes/minerva/Un32Anim",
 			"specialtyLarge" : "deathvalley/heroes/minerva/Un44Anim",
 			"large" : "deathvalley/heroes/minerva/MinervaL.png",
 			"small" : "deathvalley/heroes/minerva/MinervaS.png"
 		},
-
 		"army" : [
 			{
 				"creature" : "skelh",
@@ -49,13 +47,12 @@
 				}
 			}
 		},
-
 		"texts" : {
 			"biography" : "Minerva is one of the more sane priestesses. She tends to her troops as if they are her own children, constantly looking out for their well being, and constantly looking to grow her 'family'.",
 			"name" : "Minerva",
 			"specialty" : {
-				"description" : "Casts Animate Dead with increased effect, based on hero level compared to the level of the target unit.",
-				"tooltip" : "Spell bonus: Animate Dead",
+				"description" : "Animate Dead: effect increased by 3% for each complete N hero levels, where N is the target creature tier (minimum 1).",
+				"tooltip" : "Animate Dead: effect increased by 3% for each complete N hero levels, where N is the target creature tier (minimum 1).",
 				"name" : "Animate Dead"
 			}
 		}

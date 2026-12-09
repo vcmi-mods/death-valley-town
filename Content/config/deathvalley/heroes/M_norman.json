@@ -43,9 +43,9 @@
 		"specialty" : {
 			"bonuses" : {
 				"berserk" : {
-					"addInfo" : 3,
 					"subtype" : "berserk",
-					"type" : "SPECIAL_FIXED_VALUE_ENCHANT"
+					"type" : "SPELL",
+					"val" : 3
 				}
 			}
 		},

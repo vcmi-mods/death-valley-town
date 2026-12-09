@@ -1,5 +1,6 @@
 {
 	"skelh" : {
+		"description" : "Undead hounds serve as the first line of the Death Valley army. Their numbers make them useful for screening ranged troops; Hexerei raises them from fallen enemies.",
 		"name" : {
 			"plural" : "Skeleton Hounds",
 			"singular" : "Skeleton Hound"
@@ -144,10 +145,10 @@
 			},
 			{
 				"bonus" : {
-					"type" : "COMBAT_EVENT_TRIGGER",
+					"type" : "BATTLE_EVENT_TRIGGER",
 					"subtype" : "enchanted",
 					"addInfo" : {
-						"spell" : "airShield"
+						"spell" : "core:airShield"
 					}
 				},
 				"values" : [
@@ -166,7 +167,7 @@
 			{
 				"bonus" : {
 					"type" : "SPELL_IMMUNITY",
-					"subtype" : "spell.dispel"
+					"subtype" : "core:dispel"
 				},
 				"values" : [
 					0,

@@ -59,7 +59,7 @@
 				"targetModifier" : {
 					"smart" : true
 				},
-				"description" : "Kills one creature after attack",
+				"description" : "{Harmful Touch}\n\nAfter a melee attack or retaliation, inflicts additional damage equal to the maximum health of one affected creature.",
 				"battleEffects" : {
 					"directDamage" : {
 						"type" : "core:damage",

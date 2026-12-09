@@ -1,0 +1,16 @@
+{
+	"hero.death-valley-town.a_dvBarraka.specialty.description" : "Stíny a Banshee: rychlost +1, útok a obrana +20% za každé 4 úrovně hrdiny (zaokrouhleno nahoru).",
+	"hero.death-valley-town.a_dvBarraka.specialty.tooltip" : "Stíny a Banshee: rychlost +1, útok a obrana +20% za každé 4 úrovně hrdiny (zaokrouhleno nahoru).",
+	"hero.death-valley-town.a_dvDreygo.specialty.description" : "Vyhnanci a Malomocní: rychlost +1, útok a obrana +20% za každé 3 úrovně hrdiny (zaokrouhleno nahoru).",
+	"hero.death-valley-town.a_dvDreygo.specialty.tooltip" : "Vyhnanci a Malomocní: rychlost +1, útok a obrana +20% za každé 3 úrovně hrdiny (zaokrouhleno nahoru).",
+	"hero.death-valley-town.a_dvSylvanus.specialty.description" : "Temné čarodějnice a Noční čarodějnice: rychlost +1, útok a obrana +20% za každé 5 úrovně hrdiny (zaokrouhleno nahoru).",
+	"hero.death-valley-town.a_dvSylvanus.specialty.tooltip" : "Temné čarodějnice a Noční čarodějnice: rychlost +1, útok a obrana +20% za každé 5 úrovně hrdiny (zaokrouhleno nahoru).",
+	"hero.death-valley-town.m_SdvdarkNova.specialty.description" : "Smrťáci a Zlověstní smrťáci: rychlost +1, útok a obrana +20% za každé 6 úrovně hrdiny (zaokrouhleno nahoru).",
+	"hero.death-valley-town.m_SdvdarkNova.specialty.tooltip" : "Smrťáci a Zlověstní smrťáci: rychlost +1, útok a obrana +20% za každé 6 úrovně hrdiny (zaokrouhleno nahoru).",
+	"hero.death-valley-town.a_dvCrightoth.specialty.description" : "Balista: rychlost +1, útok a obrana +30 % za každých 5 úrovní hrdiny (zaokrouhleno nahoru).",
+	"hero.death-valley-town.a_dvCrightoth.specialty.tooltip" : "Balista: rychlost +1, útok a obrana +30 % za každých 5 úrovní hrdiny (zaokrouhleno nahoru).",
+	"hero.death-valley-town.m_dvAgorratha.specialty.description" : "Vlna smrti: účinek se zvyšuje o 5 % za každých celých N úrovní hrdiny, kde N je úroveň cílového tvora (nejméně 1).",
+	"hero.death-valley-town.m_dvAgorratha.specialty.tooltip" : "Vlna smrti: účinek se zvyšuje o 5 % za každých celých N úrovní hrdiny, kde N je úroveň cílového tvora (nejméně 1).",
+	"hero.death-valley-town.m_dvMinerva.specialty.description" : "Oživení mrtvých: účinek se zvyšuje o 5 % za každých celých N úrovní hrdiny, kde N je úroveň cílového tvora (nejméně 1).",
+	"hero.death-valley-town.m_dvMinerva.specialty.tooltip" : "Oživení mrtvých: účinek se zvyšuje o 5 % za každých celých N úrovní hrdiny, kde N je úroveň cílového tvora (nejméně 1)."
+}

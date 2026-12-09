@@ -1,5 +1,6 @@
 {
 	"mums2" : {
+		"description" : "Undead melee troops inflict Plague on susceptible targets after attacks. It deals damage and reduces attack and defence by 2 for three rounds; maximum health falls by 5%, 15% and 30% in successive rounds. A new application refreshes duration without resetting severity; Cure and Dispel remove it.",
 		"name" : {
 			"plural" : "Lepers",
 			"singular" : "Leper"
@@ -122,7 +123,7 @@
 			{
 				"bonus" : {
 					"type" : "SPELL_AFTER_ATTACK",
-					"subtype" : "curse",
+					"subtype" : "core:curse",
 					"addInfo" : [
 						1,
 						0

@@ -360,14 +360,14 @@
 				},
 				"townHall" : {
 					"name" : "Town Hall",
-					"description" : "The Town Hall allows you to purchase town structures and earns your kingdom 500 gold per day.",
+					"description" : "The Town Hall allows you to purchase town structures and earns your kingdom 1000 gold per day.",
 					"cost" : {
 						"gold" : 2500
 					}
 				},
 				"cityHall" : {
 					"name" : "City Hall",
-					"description" : "The City Hall allows you to purchase town structures and earns your kingdom 500 gold per day.",
+					"description" : "The City Hall allows you to purchase town structures and earns your kingdom 2000 gold per day.",
 					"cost" : {
 						"gold" : 5000
 					}
@@ -392,8 +392,8 @@
 					}
 				},
 				"resourceSilo" : {
-					"description" : "The Resourse Silo provides you with an additional +1 mercury each day.",
-					"name" : "Resourse Silo",
+					"description" : "The Resource Silo provides 1 additional mercury each day.",
+					"name" : "Resource Silo",
 					"cost" : {
 						"ore" : 5,
 						"gold" : 5000
@@ -412,7 +412,7 @@
 					"warMachine" : "ammoCart"
 				},
 				"special1" : {
-					"description" : "Artifact Merchants allows you to purchase artifacts.",
+					"description" : "Artifact Merchants allow you to purchase and sell artifacts.",
 					"name" : "Artifact Merchants",
 					"cost" : {
 						"gold" : 10000
@@ -448,7 +448,7 @@
 					"mode" : "auto"
 				},
 				"special2" : {
-					"description" : "The Undead King Statuary can grant visiting heroes 2000 experience points for 1000 gold.",
+					"description" : "A visiting hero may receive 2000 experience for 1000 gold once per hero.",
 					"name" : "Undead King Statuary",
 					"cost" : {
 						"gold" : 1000,
@@ -512,7 +512,7 @@
 					]
 				},
 				"grail" : {
-					"description" : "The presence of the Shadow Stele increases weekly creature generation by 50%, provides your empire with an additional 5000 gold each day. It will also change types of resurrected creatures (Shades or Banshees) from all visiting heroes.",
+					"description" : "Increases weekly creature growth by 50% and provides 5000 extra gold per day. Permanently unlocks Shades as a necromancy target for visiting heroes. Banshees may be raised instead when only their upgraded stack has room.",
 					"name" : "Shadow Stele",
 					"produce" : {
 						"gold" : 5000
@@ -526,7 +526,9 @@
 									{
 										"duration" : "PERMANENT",
 										"type" : "IMPROVED_NECROMANCY",
-										"subtype" : "creature.gghost"
+										"subtype" : "death-valley-town:gghost",
+										"val" : 0,
+										"addInfo" : 0
 									}
 								]
 							}
@@ -720,7 +722,7 @@
 					"upgrades" : "dwellingLvl6"
 				},
 				"dwellingUpLvl7" : {
-					"description" : "The Bone Laboratory allows you to recruit Ghost Golems.",
+					"description" : "The Upgraded Bone Laboratory allows you to recruit Ghost Golems.",
 					"name" : "Upg. Bone Laboratory",
 					"cost" : {
 						"ore" : 10,

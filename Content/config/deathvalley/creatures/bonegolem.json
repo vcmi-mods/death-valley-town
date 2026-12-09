@@ -1,5 +1,6 @@
 {
 	"bonegolem" : {
+		"description" : "Heavy undead melee creatures form the backbone of a late-game army. Despite their golem name they are undead, not mechanical, and are vulnerable to Slayer.",
 		"name" : {
 			"plural" : "Bone Golems",
 			"singular" : "Bone Golem"

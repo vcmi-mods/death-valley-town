@@ -1,0 +1,16 @@
+{
+	"hero.death-valley-town.a_dvBarraka.specialty.description" : "影妖、女妖的速度提高1，英雄每4级（向上取整）使其攻击力和防御力提高20%。",
+	"hero.death-valley-town.a_dvBarraka.specialty.tooltip" : "影妖、女妖的速度提高1，英雄每4级（向上取整）使其攻击力和防御力提高20%。",
+	"hero.death-valley-town.a_dvDreygo.specialty.description" : "遭弃者、厌弃者的速度提高1，英雄每3级（向上取整）使其攻击力和防御力提高20%。",
+	"hero.death-valley-town.a_dvDreygo.specialty.tooltip" : "遭弃者、厌弃者的速度提高1，英雄每3级（向上取整）使其攻击力和防御力提高20%。",
+	"hero.death-valley-town.a_dvSylvanus.specialty.description" : "黑暗女巫、暗夜女巫的速度提高1，英雄每5级（向上取整）使其攻击力和防御力提高20%。",
+	"hero.death-valley-town.a_dvSylvanus.specialty.tooltip" : "黑暗女巫、暗夜女巫的速度提高1，英雄每5级（向上取整）使其攻击力和防御力提高20%。",
+	"hero.death-valley-town.m_SdvdarkNova.specialty.description" : "收割者、冷酷收割者的速度提高1，英雄每6级（向上取整）使其攻击力和防御力提高20%。",
+	"hero.death-valley-town.m_SdvdarkNova.specialty.tooltip" : "收割者、冷酷收割者的速度提高1，英雄每6级（向上取整）使其攻击力和防御力提高20%。",
+	"hero.death-valley-town.a_dvCrightoth.specialty.description" : "弩车的速度提高1，英雄每5级（向上取整）使其攻击力和防御力提高30%。",
+	"hero.death-valley-town.a_dvCrightoth.specialty.tooltip" : "弩车的速度提高1，英雄每5级（向上取整）使其攻击力和防御力提高30%。",
+	"hero.death-valley-town.m_dvAgorratha.specialty.description" : "死亡波纹：英雄每达到完整的 N 级，效果提高 5%，N 为目标生物等级（最低为 1）。",
+	"hero.death-valley-town.m_dvAgorratha.specialty.tooltip" : "死亡波纹：英雄每达到完整的 N 级，效果提高 5%，N 为目标生物等级（最低为 1）。",
+	"hero.death-valley-town.m_dvMinerva.specialty.description" : "聚灵奇术：英雄每达到完整的 N 级，效果提高 5%，N 为目标生物等级（最低为 1）。",
+	"hero.death-valley-town.m_dvMinerva.specialty.tooltip" : "聚灵奇术：英雄每达到完整的 N 级，效果提高 5%，N 为目标生物等级（最低为 1）。"
+}

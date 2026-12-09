@@ -63,7 +63,7 @@
 						}
 					}
 				},
-				"description" : "{Unholy Aura}\r\n\r\nReduce Morale and luck by 3."
+				"description" : "{Unholy Aura}\n\nReduces Morale and Luck by 3 for 3 rounds. Repeated applications refresh the duration without stacking the penalty."
 			},
 			"none" : {},
 			"basic" : {},

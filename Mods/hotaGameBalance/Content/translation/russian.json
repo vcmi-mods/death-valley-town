@@ -1,0 +1,16 @@
+{
+	"hero.death-valley-town.a_dvBarraka.specialty.description" : "Тени и Банши: скорость +1, атака и защита +20% за каждые 4 уровней героя (с округлением вверх).",
+	"hero.death-valley-town.a_dvBarraka.specialty.tooltip" : "Тени и Банши: скорость +1, атака и защита +20% за каждые 4 уровней героя (с округлением вверх).",
+	"hero.death-valley-town.a_dvDreygo.specialty.description" : "Забальзамированные и Гнилостни: скорость +1, атака и защита +20% за каждые 3 уровней героя (с округлением вверх).",
+	"hero.death-valley-town.a_dvDreygo.specialty.tooltip" : "Забальзамированные и Гнилостни: скорость +1, атака и защита +20% за каждые 3 уровней героя (с округлением вверх).",
+	"hero.death-valley-town.a_dvSylvanus.specialty.description" : "Темные ведьмы и Ночные ведьмы: скорость +1, атака и защита +20% за каждые 5 уровней героя (с округлением вверх).",
+	"hero.death-valley-town.a_dvSylvanus.specialty.tooltip" : "Темные ведьмы и Ночные ведьмы: скорость +1, атака и защита +20% за каждые 5 уровней героя (с округлением вверх).",
+	"hero.death-valley-town.m_SdvdarkNova.specialty.description" : "Жнецы и Мрачные жнецы: скорость +1, атака и защита +20% за каждые 6 уровней героя (с округлением вверх).",
+	"hero.death-valley-town.m_SdvdarkNova.specialty.tooltip" : "Жнецы и Мрачные жнецы: скорость +1, атака и защита +20% за каждые 6 уровней героя (с округлением вверх).",
+	"hero.death-valley-town.a_dvCrightoth.specialty.description" : "Баллиста: скорость +1, атака и защита +30% за каждые 5 уровней героя (с округлением вверх).",
+	"hero.death-valley-town.a_dvCrightoth.specialty.tooltip" : "Баллиста: скорость +1, атака и защита +30% за каждые 5 уровней героя (с округлением вверх).",
+	"hero.death-valley-town.m_dvAgorratha.specialty.description" : "Волна смерти: эффект увеличивается на 5% за каждые полные N уровней героя, где N — уровень целевого существа (не менее 1).",
+	"hero.death-valley-town.m_dvAgorratha.specialty.tooltip" : "Волна смерти: эффект увеличивается на 5% за каждые полные N уровней героя, где N — уровень целевого существа (не менее 1).",
+	"hero.death-valley-town.m_dvMinerva.specialty.description" : "Оживление мёртвых: эффект увеличивается на 5% за каждые полные N уровней героя, где N — уровень целевого существа (не менее 1).",
+	"hero.death-valley-town.m_dvMinerva.specialty.tooltip" : "Оживление мёртвых: эффект увеличивается на 5% за каждые полные N уровней героя, где N — уровень целевого существа (не менее 1)."
+}

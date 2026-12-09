@@ -1,0 +1,13 @@
+{
+	"plagueProgression" : {
+		"implements" : "battleEvent",
+		"script" : "deathvalley/plagueProgression",
+		"patches" : [],
+		"priority" : 0,
+		"schema" : {
+			"properties" : {},
+			"additionalProperties" : false
+		},
+		"description" : ""
+	}
+}

@@ -1,0 +1,5 @@
+{
+	"skill.death-valley-town.dv_necromancy.description.basic" : "{Ożywienie - poziom podstawowy}\nPodstawowe Ożywienie pozwala 5% istot zabitych w bitwie zostać wskrzeszonymi z martwych jako Kościane psy.",
+	"skill.death-valley-town.dv_necromancy.description.advanced" : "{Ożywienie - poziom zaawansowany}\n\nZaawansowane Ożywienie pozwala 10% istot zabitych w bitwie zostać wskrzeszonymi z martwych jako Kościane psy.",
+	"skill.death-valley-town.dv_necromancy.description.expert" : "{Ożywienie - poziom mistrzowski}\nMistrzowskie Ożywienie pozwala 15% istot zabitych w bitwie zostać wskrzeszonymi z martwych jako Kościane psy."
+}

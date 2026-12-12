@@ -1,0 +1,263 @@
+{
+  "status": "ARCHIVED_PRESERVED",
+  "repository": "vcmi-mods/death-valley-town",
+  "sourceCommit": "ddb9e8ce732c9354cb56203c992bf114d610cec7",
+  "cleanupCommit": "7b55dea04e66cdf7d556816ed8eeff447ff83098",
+  "reviewHead": "4c2812aa12ae4b080ff27870d112383a42282acf",
+  "usage": "Historical evidence only. Not a game translation file. No automatic import.",
+  "rights": "Original repository translations retained with source provenance; no new license granted.",
+  "records": [
+    {
+      "language": "chinese",
+      "key": "building.death-valley-town.deathvalley.thievesguild.name",
+      "value": "盗贼公会",
+      "sourcePath": "Content/translation/chinese.json",
+      "englishAtSource": null,
+      "englishContextFromMain": null,
+      "reason": "Obsolete guild identifier; no matching active source verified. Preserve historical wording, not gameplay."
+    },
+    {
+      "language": "chinese",
+      "key": "building.death-valley-town.deathvalley.thievesguild.description",
+      "value": "盗贼公会使英雄视野提升1格。",
+      "sourcePath": "Content/translation/chinese.json",
+      "englishAtSource": null,
+      "englishContextFromMain": null,
+      "reason": "Obsolete guild identifier; no matching active source verified. Preserve historical wording, not gameplay."
+    },
+    {
+      "language": "czech",
+      "key": "building.death-valley-town.deathvalley.thievesguild.name",
+      "value": "Cech zlodějů",
+      "sourcePath": "Content/translation/czech.json",
+      "englishAtSource": null,
+      "englishContextFromMain": null,
+      "reason": "Obsolete guild identifier; no matching active source verified. Preserve historical wording, not gameplay."
+    },
+    {
+      "language": "czech",
+      "key": "building.death-valley-town.deathvalley.thievesguild.description",
+      "value": "Cech zlodějů umožňuje tvému hrdinovi vidět o 1 pole dále.",
+      "sourcePath": "Content/translation/czech.json",
+      "englishAtSource": null,
+      "englishContextFromMain": null,
+      "reason": "Obsolete guild identifier; no matching active source verified. Preserve historical wording, not gameplay."
+    },
+    {
+      "language": "french",
+      "key": "building.death-valley-town.deathvalley.thievesguild.name",
+      "value": "Guilde des Voleurs",
+      "sourcePath": "Content/translation/french.json",
+      "englishAtSource": null,
+      "englishContextFromMain": null,
+      "reason": "Obsolete guild identifier; no matching active source verified. Preserve historical wording, not gameplay."
+    },
+    {
+      "language": "french",
+      "key": "building.death-valley-town.deathvalley.thievesguild.description",
+      "value": "La Guilde des Voleurs permet à votre héros de voir +1 case plus loin dans le linceul.",
+      "sourcePath": "Content/translation/french.json",
+      "englishAtSource": null,
+      "englishContextFromMain": null,
+      "reason": "Obsolete guild identifier; no matching active source verified. Preserve historical wording, not gameplay."
+    },
+    {
+      "language": "german",
+      "key": "building.death-valley-town.deathvalley.thievesguild.name",
+      "value": "Diebesgilde",
+      "sourcePath": "Content/translation/german.json",
+      "englishAtSource": null,
+      "englishContextFromMain": null,
+      "reason": "Obsolete guild identifier; no matching active source verified. Preserve historical wording, not gameplay."
+    },
+    {
+      "language": "german",
+      "key": "building.death-valley-town.deathvalley.thievesguild.description",
+      "value": "Die Diebesgilde erlaubt es deinem Helden, +1 Feld weiter in dan Schleier hineinzusehen.",
+      "sourcePath": "Content/translation/german.json",
+      "englishAtSource": null,
+      "englishContextFromMain": null,
+      "reason": "Obsolete guild identifier; no matching active source verified. Preserve historical wording, not gameplay."
+    },
+    {
+      "language": "polish",
+      "key": "building.death-valley-town.deathvalley.thievesguild.name",
+      "value": "Gildia Złodziei",
+      "sourcePath": "Content/translation/polish.json",
+      "englishAtSource": null,
+      "englishContextFromMain": null,
+      "reason": "Obsolete guild identifier; no matching active source verified. Preserve historical wording, not gameplay."
+    },
+    {
+      "language": "polish",
+      "key": "building.death-valley-town.deathvalley.birds.name",
+      "value": "Dolina",
+      "sourcePath": "Content/translation/polish.json",
+      "englishAtSource": null,
+      "englishContextFromMain": null,
+      "reason": "Historical Polish value differs from current Birds translation; do not activate."
+    },
+    {
+      "language": "polish",
+      "key": "building.death-valley-town.deathvalley.thievesguild.description",
+      "value": "Gildia Złodziei pozwala Twojemu bohaterowi widzieć +1 pole w głąb zasłony.",
+      "sourcePath": "Content/translation/polish.json",
+      "englishAtSource": null,
+      "englishContextFromMain": null,
+      "reason": "Obsolete guild identifier; no matching active source verified. Preserve historical wording, not gameplay."
+    },
+    {
+      "language": "polish",
+      "key": "building.death-valley-town.deathvalley.birds.description",
+      "value": "Dolina",
+      "sourcePath": "Content/translation/polish.json",
+      "englishAtSource": null,
+      "englishContextFromMain": null,
+      "reason": "Historical Polish value differs from current Birds translation; do not activate."
+    },
+    {
+      "language": "russian",
+      "key": "building.death-valley-town.deathvalley.thievesguild.name",
+      "value": "Гильдия Воров",
+      "sourcePath": "Content/translation/russian.json",
+      "englishAtSource": null,
+      "englishContextFromMain": null,
+      "reason": "Obsolete guild identifier; no matching active source verified. Preserve historical wording, not gameplay."
+    },
+    {
+      "language": "russian",
+      "key": "building.death-valley-town.deathvalley.thievesguild.description",
+      "value": "Гильдия Воров позволяет вашему герою видеть +1 пространство дальше за завесу.",
+      "sourcePath": "Content/translation/russian.json",
+      "englishAtSource": null,
+      "englishContextFromMain": null,
+      "reason": "Obsolete guild identifier; no matching active source verified. Preserve historical wording, not gameplay."
+    },
+    {
+      "language": "chinese",
+      "key": "building.death-valley-town.deathvalley.dwellingLvl3.description",
+      "value": "金字塔允许你招募遭弃者。",
+      "sourcePath": "Mods/legacy/Content/translation/chinese.json",
+      "englishAtSource": null,
+      "englishContextFromMain": "The Decayed Vault allows you to recruit Outcasts.",
+      "reason": "Distinct historic Legacy value removed during cleanup; current names/mechanics may differ. Do not overwrite current translation."
+    },
+    {
+      "language": "chinese",
+      "key": "building.death-valley-town.deathvalley.dwellingLvl3.name",
+      "value": "金字塔",
+      "sourcePath": "Mods/legacy/Content/translation/chinese.json",
+      "englishAtSource": null,
+      "englishContextFromMain": "Decayed Vault",
+      "reason": "Distinct historic Legacy value removed during cleanup; current names/mechanics may differ. Do not overwrite current translation."
+    },
+    {
+      "language": "chinese",
+      "key": "building.death-valley-town.deathvalley.dwellingLvl5.description",
+      "value": "尖叫精舍允许你招募黑暗女巫。",
+      "sourcePath": "Mods/legacy/Content/translation/chinese.json",
+      "englishAtSource": null,
+      "englishContextFromMain": "The Abode of Night allows you to recruit Dark Witches.",
+      "reason": "Distinct historic Legacy value removed during cleanup; current names/mechanics may differ. Do not overwrite current translation."
+    },
+    {
+      "language": "chinese",
+      "key": "building.death-valley-town.deathvalley.dwellingLvl5.name",
+      "value": "尖叫精舍",
+      "sourcePath": "Mods/legacy/Content/translation/chinese.json",
+      "englishAtSource": null,
+      "englishContextFromMain": "Abode of Night",
+      "reason": "Distinct historic Legacy value removed during cleanup; current names/mechanics may differ. Do not overwrite current translation."
+    },
+    {
+      "language": "chinese",
+      "key": "building.death-valley-town.deathvalley.dwellingUpLvl3.description",
+      "value": "高级金字塔允许你招募厌弃者。",
+      "sourcePath": "Mods/legacy/Content/translation/chinese.json",
+      "englishAtSource": null,
+      "englishContextFromMain": "The Upgraded Decayed Vault allows you to recruit Lepers.",
+      "reason": "Distinct historic Legacy value removed during cleanup; current names/mechanics may differ. Do not overwrite current translation."
+    },
+    {
+      "language": "chinese",
+      "key": "building.death-valley-town.deathvalley.dwellingUpLvl3.name",
+      "value": "高级金字塔",
+      "sourcePath": "Mods/legacy/Content/translation/chinese.json",
+      "englishAtSource": null,
+      "englishContextFromMain": "Upg. Decayed Vault",
+      "reason": "Distinct historic Legacy value removed during cleanup; current names/mechanics may differ. Do not overwrite current translation."
+    },
+    {
+      "language": "chinese",
+      "key": "building.death-valley-town.deathvalley.dwellingUpLvl5.description",
+      "value": "高级尖叫精舍允许你招募暗夜女巫。",
+      "sourcePath": "Mods/legacy/Content/translation/chinese.json",
+      "englishAtSource": null,
+      "englishContextFromMain": "The Upgraded Abode of Night allows you to recruit Night Witches.",
+      "reason": "Distinct historic Legacy value removed during cleanup; current names/mechanics may differ. Do not overwrite current translation."
+    },
+    {
+      "language": "chinese",
+      "key": "building.death-valley-town.deathvalley.dwellingUpLvl5.name",
+      "value": "高级尖叫精舍",
+      "sourcePath": "Mods/legacy/Content/translation/chinese.json",
+      "englishAtSource": null,
+      "englishContextFromMain": "Upg. Abode of Night",
+      "reason": "Distinct historic Legacy value removed during cleanup; current names/mechanics may differ. Do not overwrite current translation."
+    },
+    {
+      "language": "chinese",
+      "key": "building.death-valley-town.deathvalley.grail.description",
+      "value": "棱晶之塔使每周的生物产量提高50%，每天为你的王国额外提供5000个金币，使英雄的招魂术可以驱役的对象转变为死灵女妖。",
+      "sourcePath": "Mods/legacy/Content/translation/chinese.json",
+      "englishAtSource": null,
+      "englishContextFromMain": "The presence of the Shadow Stele increases weekly creature generation by 50%, provides your empire with an additional 5000 gold each day. It will also change types of resurrected creatures (Shades or Banshees) from all visiting heroes.",
+      "reason": "Distinct historic Legacy value removed during cleanup; current names/mechanics may differ. Do not overwrite current translation."
+    },
+    {
+      "language": "chinese",
+      "key": "building.death-valley-town.deathvalley.grail.name",
+      "value": "棱晶之塔",
+      "sourcePath": "Mods/legacy/Content/translation/chinese.json",
+      "englishAtSource": null,
+      "englishContextFromMain": "Shadow Stele",
+      "reason": "Distinct historic Legacy value removed during cleanup; current names/mechanics may differ. Do not overwrite current translation."
+    },
+    {
+      "language": "chinese",
+      "key": "building.death-valley-town.deathvalley.grail.rewards.0",
+      "value": "{棱晶之塔}\r\n\r\n当你走近神秘的棱晶之塔时，你会被它神秘的光环所感染。伸手触摸这个神秘的结构后，你的招魂能力被永久增强。",
+      "sourcePath": "Mods/legacy/Content/translation/chinese.json",
+      "englishAtSource": null,
+      "englishContextFromMain": "{Shadow Stele}\r\n\r\nAs you approach the mysterious Shadow Stele, you are infected by its enigmatic aura. When you touch this mysterious structure with your hands, your necromancy is permanently enhanced.",
+      "reason": "Distinct historic Legacy value removed during cleanup; current names/mechanics may differ. Do not overwrite current translation."
+    },
+    {
+      "language": "chinese",
+      "key": "building.death-valley-town.deathvalley.special2.description",
+      "value": "死亡骑士雕像使每个来访的英雄士气+2。",
+      "sourcePath": "Mods/legacy/Content/translation/chinese.json",
+      "englishAtSource": null,
+      "englishContextFromMain": "The Undead King Statuary can grant visiting heroes 2000 experience points for 1000 gold.",
+      "reason": "Distinct historic Legacy value removed during cleanup; current names/mechanics may differ. Do not overwrite current translation."
+    },
+    {
+      "language": "chinese",
+      "key": "hero.death-valley-town.a_dvDreygo.biography",
+      "value": "德雷戈曾经是山谷的统治者。他因叛国阴谋被推翻。他的王室，侍卫和所有忠实的支持者遭到屠杀，埋进金字塔里。但是，他的怨气是如此之深，以至于他站了起来，恢复自己臣民的生气，并杀死了背叛他的不忠者。从那时起，他一直领导着忠实的遭弃者部队。",
+      "sourcePath": "Mods/legacy/Content/translation/chinese.json",
+      "englishAtSource": null,
+      "englishContextFromMain": "Dreygo was once a ruler of the valley. He was overthrown due to a treasonous plot. He his royal family, guards, and all of his loyal supporters were slaughtered, and entomed in the pyramids. However, his rage was so great he rose, animated his subjects, and slaughtered the disloyal cowards who betrayed him. He has led his loyal mummy subjects ever since.",
+      "reason": "Distinct historic Legacy value removed during cleanup; current names/mechanics may differ. Do not overwrite current translation."
+    },
+    {
+      "language": "chinese",
+      "key": "mapObject.death-valley-town.creatureGeneratorCommon.dvAbode.name",
+      "value": "尖叫精舍",
+      "sourcePath": "Mods/legacy/Content/translation/chinese.json",
+      "englishAtSource": null,
+      "englishContextFromMain": "Abode of Night",
+      "reason": "Distinct historic Legacy value removed during cleanup; current names/mechanics may differ. Do not overwrite current translation."
+    }
+  ]
+}

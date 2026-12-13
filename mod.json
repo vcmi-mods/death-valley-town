@@ -1,6 +1,6 @@
 {
-	"name" : "Death Valley",
-	"description" : "Necro town",
+	"name" : "Death Valley Legacy Collection",
+	"description" : "An alternative undead town in two editions. Age of the Shadow Stele (Modern) is the default; enable Age of the Glass Pyramid (Legacy) for the historical town design, building rules and siege defenses. Both editions share the audited creatures, heroes and battle mechanics.",
 	"author" : "VCMI ROFL and Turbanellos(Ben Yan), Andruids",
 	"contact" : "forum.vcmi.eu",
 	"version" : "1.62",
@@ -114,42 +114,42 @@
 		]
 	},
 	"chinese" : {
-		"name" : "死亡谷",
+		"name" : "死亡谷经典合集",
 		"description" : "死亡谷是一个新的亡灵种族，和教廷一样有着独特的宗教性艺术感。听闻教廷幸存者传播教义后，一些亡灵巫师开始追随死亡中的新生。于是他们离开迪雅，和这些幸存者一起建立了新的国度。虽然和墓园同为不死阵营，但他们不喜欢巫妖和吸血鬼。",
 		"translations" : [
 			"translation/chinese.json"
 		]
 	},
 	"french" : {
-		"name" : "Vallée de la Mort",
+		"name" : "Vallée de la Mort – Collection historique",
 		"description" : "Ville de la Vallée de la Mort",
 		"translations" : [
 			"translation/french.json"
 		]
 	},
 	"german" : {
-		"name" : "Tal des Todes",
+		"name" : "Tal des Todes – Legacy Collection",
 		"description" : "Tal des Todes Stadt",
 		"translations" : [
 			"translation/german.json"
 		]
 	},
 	"polish" : {
-		"name" : "Dolina Śmierci",
-		"description" : "Dodaje alternatywne miasto nieumarłych Dolina Śmierci",
+		"name" : "Dolina Śmierci – Kolekcja historyczna",
+		"description" : "Alternatywne miasto nieumarłych w dwóch edycjach. Era Steli Cienia (Modern) jest domyślna. Włącz Erę Szklanej Piramidy (Legacy), aby przywrócić historyczny wygląd, zasady rozbudowy i obronę miasta. Obie edycje korzystają ze wspólnych jednostek, bohaterów i mechanik bojowych.",
 		"translations" : [
 			"translation/polish.json"
 		]
 	},
 	"russian" : {
-		"name" : "Долина Смерти",
+		"name" : "Долина Смерти — историческая коллекция",
 		"description" : "Новый город Долина Смерти, более зловещий некрополь, заселенный жуткой нежитью.",
 		"translations" : [
 			"translation/russian.json"
 		]
 	},
 	"czech" : {
-		"name" : "Údolí Smrti",
+		"name" : "Údolí Smrti – historická kolekce",
 		"description" : "Údolí smrti je město vybudované na troskách dávných pohřebišť, kde vládne temná magie a moc nekromancie. Vládci tohoto města povolávají padlé zpět do služby a jejich armády nikdy skutečně nepřestanou růst.<br/><br/>Jeho armádu tvoří <b>kostění psi</b>, <b>kostění lučištníci</b>, <b>vyhnanci</b>, <b>stíny</b>, <b>temné čarodějnice</b> a strašliví <b>smrťáci</b>, posílení <b>kostěnými golemy</b> a mocnými pány smrti.<br/><br/>Údolí smrti se specializuje na <b>nekromancii</b> a <b>oživení</b>, temné rituály a nekonečný proud nemrtvých, který drtí nepřátele svou neúnavností. Hrdinové této frakce dokáží z každého bojiště učinit místo, kde smrt není koncem, ale začátkem.<br/><br/>Je to frakce pro hráče, kteří touží po ovládnutí sil temnoty, oživování padlých a po armádě, která nikdy nezahyne.",
 		"translations" : [
 			"translation/czech.json"

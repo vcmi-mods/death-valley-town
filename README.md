@@ -1,3 +1,12 @@
+# Death Valley Legacy Collection
+
+Two editions of the same undead town: **Age of the Shadow Stele (Modern)** is the default; enable **Legacy – Age of the Glass Pyramid** for the historical town design, construction rules and siege defenses.
+
+## Player guides
+
+- [English – Player Guide (PDF)](docs/Death_Valley_Player_Guide_EN.pdf)
+- [Polski – Poradnik gracza (PDF)](docs/Death_Valley_Player_Guide_PL.pdf)
+
 # How to contribute
 
 1. Discuss your contributions with the author Andruids or @by003 on GitHub

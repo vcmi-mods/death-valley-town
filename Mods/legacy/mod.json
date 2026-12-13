@@ -1,6 +1,6 @@
 {
-	"name" : "Legacy view",
-	"description" : "Restores the historical town design and its original building rules.",
+	"name" : "Legacy – Age of the Glass Pyramid",
+	"description" : "Restores the historical town and siege graphics, adventure-map dwellings, building names, construction rules, the Death Knight Statuary, Glass Pyramid and the 75-damage Pitfall moat. Shares the audited creatures, heroes and combat mechanics with Modern. This is not a visual-only overlay.",
 	"author" : "VCMI ROFL and Turbanellos(Ben Yan), Andruids",
 	"contact" : "forum.vcmi.eu",
 	"version" : "1.0",
@@ -10,14 +10,14 @@
 	],
 	"keepDisabled" : true,
 	"chinese" : {
-		"name" : "旧版外观",
+		"name" : "经典版 – 玻璃金字塔时代",
 		"description" : "恢复城镇的历史外观和原有建筑规则。",
 		"translations" : [
 			"translation/chinese.json"
 		]
 	},
 	"czech" : {
-		"name" : "Původní vzhled",
+		"name" : "Legacy – Věk skleněné pyramidy",
 		"description" : "Obnovuje historický vzhled města a původní pravidla výstavby.",
 		"translations" : [
 			"translation/czech.json"
@@ -33,8 +33,8 @@
 		"translation/english.json"
 	],
 	"polish" : {
-		"name" : "Historyczny wygląd",
-		"description" : "Przywraca historyczny wygląd i mechanikę miasta.",
+		"name" : "Legacy – Era Szklanej Piramidy",
+		"description" : "Przywraca historyczne grafiki miasta, oblężenia i siedlisk na mapie przygody, nazwy budynków, zasady rozbudowy, Posąg Rycerza Śmierci, Szklaną Piramidę oraz fosę Pitfall (75 obrażeń). Jednostki, bohaterowie i mechaniki bojowe pozostają wspólne z Modern. To nie jest wyłącznie nakładka graficzna.",
 		"translations" : [
 			"translation/polish.json"
 		]
@@ -43,18 +43,21 @@
 		"translations" : [
 			"translation/french.json"
 		],
-		"description" : "Restaure l’apparence historique de la ville et ses règles de construction originales."
+		"description" : "Restaure l’apparence historique de la ville et ses règles de construction originales.",
+		"name" : "Legacy – Âge de la pyramide de verre"
 	},
 	"german" : {
 		"translations" : [
 			"translation/german.json"
 		],
-		"description" : "Stellt das historische Aussehen und die ursprünglichen Bauregeln der Stadt wieder her."
+		"description" : "Stellt das historische Aussehen und die ursprünglichen Bauregeln der Stadt wieder her.",
+		"name" : "Legacy – Zeitalter der Glaspyramide"
 	},
 	"russian" : {
 		"translations" : [
 			"translation/russian.json"
 		],
-		"description" : "Восстанавливает исторический облик города и первоначальные правила строительства."
+		"description" : "Восстанавливает исторический облик города и первоначальные правила строительства.",
+		"name" : "Legacy — эпоха стеклянной пирамиды"
 	}
 }

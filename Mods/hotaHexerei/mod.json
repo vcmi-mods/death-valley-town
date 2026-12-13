@@ -1,5 +1,5 @@
 {
-	"name" : "HotA Hexerei compatibility",
+	"name" : "HotA – Hexerei Balance",
 	"description" : "Adjusts Hexerei to the HotA Necromancy balance.",
 	"modType" : "Compatibility",
 	"author" : "VCMI ROFL and Turbanellos(Ben Yan), Andruids",
@@ -21,7 +21,7 @@
 		"translations" : [
 			"translation/polish.json"
 		],
-		"name" : "Kompatybilność Hexerei z HotA",
+		"name" : "HotA – Balans Hexerei",
 		"description" : "Dostosowuje Hexerei do balansu nekromancji HotA."
 	},
 	"chinese" : {

@@ -18,6 +18,10 @@ mapfile -d '' KEEP < <(find . -mindepth 1 -maxdepth 1 \
 	\( -iname mod.json -o -iname content.zip -o -iname mods -o -iname screenshots \) -print0)
 cp -a "${KEEP[@]}" ".pack/${WRAP}/"
 
+# Include public player guides, but not the internal localization archive.
+mkdir -p ".pack/${WRAP}/docs"
+cp -- docs/Death_Valley_Player_Guide_EN.pdf docs/Death_Valley_Player_Guide_PL.pdf ".pack/${WRAP}/docs/"
+
 # Drop every description/ dir in submods (any case, any depth): its per-language .md
 # is folded into mod.json at release time.
 find ".pack/${WRAP}" -type d -iname description -prune -exec rm -rf {} +

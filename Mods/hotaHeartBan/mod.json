@@ -1,5 +1,5 @@
 {
-	"name" : "HotA Heart assembly restriction",
+	"name" : "HotA – Heart of the Shadow Restriction",
 	"description" : "Disables assembly and disassembly of Heart of the Shadow when HotA Disallow Cloak of the Undead King is active. Existing Hearts and their bonuses remain unchanged.",
 	"modType" : "Compatibility",
 	"author" : "VCMI ROFL and Turbanellos(Ben Yan), Andruids",
@@ -20,7 +20,7 @@
 		}
 	},
 	"polish" : {
-		"name" : "HotA – zakaz składania Heart",
+		"name" : "HotA – Ograniczenie Serca Cienia",
 		"description" : "Wyłącza składanie i rozkładanie Serca Cienia przy aktywnym zakazie składania Płaszcza Nieumarłego Króla w HotA. Nie usuwa istniejących artefaktów ani ich premii."
 	},
 	"german" : {

@@ -286,5 +286,6 @@
 	"creatures.death-valley-town.commander2.description": "Ce commandant mort-vivant alternatif possède les mêmes capacités de base que le Seigneur de la Mort : deux hexagones, Fortune au niveau expert une fois par combat et 5 % de réduction des dégâts magiques. Ses compétences de commandant peuvent modifier son rôle.",
 	"mod.hotaheartban.name": "HotA – restriction du Cœur",
 	"mod.hotaheartban.description": "Interdit l’assemblage et le démontage du Cœur de l’ombre lorsque l’interdiction de la Cape du roi des morts-vivants de HotA est active. Les artefacts existants et leurs bonus restent inchangés.",
-	"mod.legacy.description": "Restaure l’apparence historique de la ville et ses règles de construction originales."
+	"mod.legacy.description": "Restaure l’apparence historique de la ville et ses règles de construction originales.",
+	"mod.legacy.name": "Legacy – Âge de la pyramide de verre"
 }

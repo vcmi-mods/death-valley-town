@@ -278,5 +278,6 @@
 	"creatures.death-valley-town.commander2.description": "Dieser alternative untote Kommandant besitzt dieselben Grundfähigkeiten wie der Todesfürst: zwei Hexfelder, Glück auf Expertenstufe einmal pro Kampf und 5 % Zauberschadensreduktion. Kommandantenfähigkeiten können seine Kampfrolle weiter verändern.",
 	"mod.hotaheartban.name": "HotA – Herz-Kombinationsverbot",
 	"mod.hotaheartban.description": "Deaktiviert das Zusammensetzen und Zerlegen des Herzens des Schattens, wenn HotAs Verbot des Umhangs des untoten Königs aktiv ist. Vorhandene Artefakte und ihre Boni bleiben erhalten.",
-	"mod.legacy.description": "Stellt das historische Aussehen und die ursprünglichen Bauregeln der Stadt wieder her."
+	"mod.legacy.description": "Stellt das historische Aussehen und die ursprünglichen Bauregeln der Stadt wieder her.",
+	"mod.legacy.name": "Legacy – Zeitalter der Glaspyramide"
 }

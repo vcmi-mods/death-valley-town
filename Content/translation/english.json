@@ -286,14 +286,14 @@
 	"spell.death-valley-town.reaperAb1.description.expert" : "{Harmful Touch}\n\nAfter a melee attack or retaliation, inflicts additional damage equal to the maximum health of one affected creature.",
 	"spell.death-valley-town.reaperAb1.description.none" : "{Harmful Touch}\n\nAfter a melee attack or retaliation, inflicts additional damage equal to the maximum health of one affected creature.",
 	"spell.death-valley-town.reaperAb1.name" : "Harmful Touch",
-	"mod.name" : "Death Valley",
-	"mod.description" : "Necro town",
-	"mod.hotagamebalance.name" : "HotA Hero Balance compatibility",
+	"mod.name" : "Death Valley Legacy Collection",
+	"mod.description" : "An alternative undead town in two editions. Age of the Shadow Stele (Modern) is the default; enable Age of the Glass Pyramid (Legacy) for the historical town design, building rules and siege defenses. Both editions share the audited creatures, heroes and battle mechanics.",
+	"mod.hotagamebalance.name" : "HotA – Hero Specialties",
 	"mod.hotagamebalance.description" : "Adapts Death Valley creature and damage/healing spell specialties to HotA Game Balance.",
-	"mod.hotaheartban.name" : "HotA Heart assembly restriction",
+	"mod.hotaheartban.name" : "HotA – Heart of the Shadow Restriction",
 	"mod.hotaheartban.description" : "Disables assembly and disassembly of Heart of the Shadow when HotA Disallow Cloak of the Undead King is active. Existing Hearts and their bonuses remain unchanged.",
-	"mod.hotahexerei.name" : "HotA Hexerei compatibility",
+	"mod.hotahexerei.name" : "HotA – Hexerei Balance",
 	"mod.hotahexerei.description" : "Adjusts Hexerei to the HotA Necromancy balance.",
-	"mod.legacy.name" : "Legacy view",
-	"mod.legacy.description" : "Restores the historical town design and its original building rules."
+	"mod.legacy.name" : "Legacy – Age of the Glass Pyramid",
+	"mod.legacy.description" : "Restores the historical town and siege graphics, adventure-map dwellings, building names, construction rules, the Death Knight Statuary, Glass Pyramid and the 75-damage Pitfall moat. Shares the audited creatures, heroes and combat mechanics with Modern. This is not a visual-only overlay."
 }
